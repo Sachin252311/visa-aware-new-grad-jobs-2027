@@ -1,0 +1,42 @@
+name: Daily visa-aware job update
+
+on:
+  schedule:
+    # 13:00 UTC is 8:00 AM Eastern Standard Time (9:00 AM Eastern Daylight Time).
+    - cron: "0 13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-visa-aware-job-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Fetch live roles
+        run: node scripts/update_jobs.mjs
+
+      - name: Commit and push if listings changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md data/jobs.json
+          if git diff --staged --quiet; then
+            echo "No changes to README.md or data/jobs.json."
+            exit 0
+          fi
+          git commit -m "Update live new grad and internship listings"
+          git push

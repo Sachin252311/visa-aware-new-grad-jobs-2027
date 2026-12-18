@@ -1,0 +1,12 @@
+{
+  "name": "visa-aware-new-grad-jobs-2027",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "update": "node scripts/update_jobs.mjs",
+    "test": "node --test"
+  }
+}
