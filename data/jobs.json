@@ -1,0 +1,5033 @@
+{
+  "generatedAt": "2026-12-18T21:28:53.294Z",
+  "companyCount": 50,
+  "listedCount": 275,
+  "newGradCount": 58,
+  "internshipCount": 217,
+  "filteredOutCount": 113,
+  "unscreenedCount": 0,
+  "skippedBoards": [],
+  "roles": [
+    {
+      "company": "Applied Intuition",
+      "slug": "applied-intuition",
+      "sponsorUrl": "https://vistarapath.com/sponsors/applied-intuition",
+      "title": "Cybersecurity Software Engineer - New Grad (2027)",
+      "url": "https://jobs.ashbyhq.com/applied/a561fff8-aa38-4a5d-8b29-66c191f7328e",
+      "location": "Sunnyvale, California, United States",
+      "category": "new_grad",
+      "updated": "2026-09-02",
+      "ats": "ashby",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Applied Intuition",
+      "slug": "applied-intuition",
+      "sponsorUrl": "https://vistarapath.com/sponsors/applied-intuition",
+      "title": "Forward Deployed Engineer - New Grad (2027)",
+      "url": "https://jobs.ashbyhq.com/applied/31140958-d768-452c-8498-0b1c7f403943",
+      "location": "Sunnyvale, California, United States",
+      "category": "new_grad",
+      "updated": "2026-09-02",
+      "ats": "ashby",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Notion",
+      "slug": "notion-labs",
+      "sponsorUrl": "https://vistarapath.com/sponsors/notion-labs",
+      "title": "Software Engineer, Early Career (AI)",
+      "url": "https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28",
+      "location": "San Francisco, California, United States",
+      "category": "new_grad",
+      "updated": "2026-07-06",
+      "ats": "ashby",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Notion",
+      "slug": "notion-labs",
+      "sponsorUrl": "https://vistarapath.com/sponsors/notion-labs",
+      "title": "Software Engineer, Growth (Early Career)",
+      "url": "https://jobs.ashbyhq.com/notion/297b4ece-765f-4eea-b1b8-46057cb6501f",
+      "location": "San Francisco, California, United States",
+      "category": "new_grad",
+      "updated": "2026-07-06",
+      "ats": "ashby",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Notion",
+      "slug": "notion-labs",
+      "sponsorUrl": "https://vistarapath.com/sponsors/notion-labs",
+      "title": "Software Engineer Intern (Summer 2027)",
+      "url": "https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c",
+      "location": "San Francisco, California, United States; New York, New York, United States",
+      "category": "internship",
+      "updated": "2026-08-14",
+      "ats": "ashby",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Notion",
+      "slug": "notion-labs",
+      "sponsorUrl": "https://vistarapath.com/sponsors/notion-labs",
+      "title": "Software Engineer, New Grad (Dec 2026)",
+      "url": "https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816",
+      "location": "San Francisco, California, United States",
+      "category": "new_grad",
+      "updated": "2026-08-14",
+      "ats": "ashby",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Notion",
+      "slug": "notion-labs",
+      "sponsorUrl": "https://vistarapath.com/sponsors/notion-labs",
+      "title": "Software Engineering Intern, Full Stack (Summer 2027)",
+      "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413",
+      "location": "San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-11-06",
+      "ats": "ashby",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Notion",
+      "slug": "notion-labs",
+      "sponsorUrl": "https://vistarapath.com/sponsors/notion-labs",
+      "title": "Software Engineering Intern, iOS (Summer 2027)",
+      "url": "https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947",
+      "location": "New York, New York, United States",
+      "category": "internship",
+      "updated": "2026-11-06",
+      "ats": "ashby",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Notion",
+      "slug": "notion-labs",
+      "sponsorUrl": "https://vistarapath.com/sponsors/notion-labs",
+      "title": "Product Design Intern (Summer 2027)",
+      "url": "https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9",
+      "location": "New York, New York, United States",
+      "category": "internship",
+      "updated": "2026-11-10",
+      "ats": "ashby",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Deployment Strategist, New Grad - Intel, US Government",
+      "url": "https://jobs.lever.co/palantir/5d8286d6-992a-404b-94af-99c173d40299",
+      "location": "Washington, D.C., United States",
+      "category": "new_grad",
+      "updated": "2026-06-15",
+      "ats": "lever",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Finance Operator Intern",
+      "url": "https://jobs.lever.co/palantir/bd7766c4-6aea-4b37-8d47-a8864bb9bd69",
+      "location": "New York, NY, United States",
+      "category": "internship",
+      "updated": "2026-10-31",
+      "ats": "lever",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Forward Deployed Software Engineer, Internship - France",
+      "url": "https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f",
+      "location": "New York, NY, United States",
+      "category": "internship",
+      "updated": "2026-03-10",
+      "ats": "lever",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Forward Deployed Software Engineer, Internship - US Government",
+      "url": "https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e",
+      "location": "Honolulu, HI, United States",
+      "category": "internship",
+      "updated": "2025-12-11",
+      "ats": "lever",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Forward Deployed Software Engineer, Internship - US Government",
+      "url": "https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f",
+      "location": "New York, NY, United States",
+      "category": "internship",
+      "updated": "2022-06-30",
+      "ats": "lever",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Forward Deployed Software Engineer, Internship - US Government",
+      "url": "https://jobs.lever.co/palantir/e6ff8bf2-135e-474d-ad37-24f490ae1dd2",
+      "location": "Washington, D.C., United States",
+      "category": "internship",
+      "updated": "2021-07-01",
+      "ats": "lever",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Forward Deployed Software Engineer, Internship - Warp Speed",
+      "url": "https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb",
+      "location": "New York, NY, United States",
+      "category": "internship",
+      "updated": "2026-10-22",
+      "ats": "lever",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Forward Deployed Software Engineer, New Grad - Commercial",
+      "url": "https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728",
+      "location": "New York, NY, United States",
+      "category": "new_grad",
+      "updated": "2025-06-13",
+      "ats": "lever",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Forward Deployed Software Engineer, New Grad - Commercial",
+      "url": "https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40",
+      "location": "Chicago, IL, United States",
+      "category": "new_grad",
+      "updated": "2026-06-29",
+      "ats": "lever",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Forward Deployed Software Engineer, New Grad - Warp Speed",
+      "url": "https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7",
+      "location": "New York, NY, United States",
+      "category": "new_grad",
+      "updated": "2026-10-22",
+      "ats": "lever",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Product Designer, Internship",
+      "url": "https://jobs.lever.co/palantir/1a935143-e857-480c-bc5a-ad625d754eb6",
+      "location": "New York, NY, United States",
+      "category": "internship",
+      "updated": "2019-10-10",
+      "ats": "lever",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Product Designer, New Grad",
+      "url": "https://jobs.lever.co/palantir/4c0fb3a1-8256-4d14-9a27-23727235752e",
+      "location": "New York, NY, United States",
+      "category": "new_grad",
+      "updated": "2017-08-10",
+      "ats": "lever",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, Internship - Connectivity Platform and Product",
+      "url": "https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743",
+      "location": "New York, NY, United States",
+      "category": "internship",
+      "updated": "2026-11-04",
+      "ats": "lever",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, Internship - Connectivity Platform and Product",
+      "url": "https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e",
+      "location": "Denver, CO, United States",
+      "category": "internship",
+      "updated": "2026-11-10",
+      "ats": "lever",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, Internship - Data Connectors",
+      "url": "https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a",
+      "location": "New York, NY, United States",
+      "category": "internship",
+      "updated": "2026-11-04",
+      "ats": "lever",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, Internship - Privacy & Civil Liberties Engineering",
+      "url": "https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b",
+      "location": "New York, NY, United States",
+      "category": "internship",
+      "updated": "2016-10-06",
+      "ats": "lever",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, Internship - Query Engines",
+      "url": "https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13",
+      "location": "New York, NY, United States",
+      "category": "internship",
+      "updated": "2026-10-19",
+      "ats": "lever",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, New Grad - Privacy & Civil Liberties Engineering",
+      "url": "https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90",
+      "location": "New York, NY, United States",
+      "category": "new_grad",
+      "updated": "2026-06-25",
+      "ats": "lever",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, New Grad - Query Engines",
+      "url": "https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac",
+      "location": "New York, NY, United States",
+      "category": "new_grad",
+      "updated": "2026-10-19",
+      "ats": "lever",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Ramp",
+      "slug": "ramp-business",
+      "sponsorUrl": "https://vistarapath.com/sponsors/ramp-business",
+      "title": "Customer Experience Associate | New Grad",
+      "url": "https://jobs.ashbyhq.com/ramp/fc971889-db1d-4a20-a25e-f282f9296936",
+      "location": "New York, NY (HQ); New York City, NY, USA; San Francisco, CA; San Fransisco, California , USA",
+      "category": "new_grad",
+      "updated": "2026-11-06",
+      "ats": "ashby",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Ramp",
+      "slug": "ramp-business",
+      "sponsorUrl": "https://vistarapath.com/sponsors/ramp-business",
+      "title": "Sales Development Representative | New Grad",
+      "url": "https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88",
+      "location": "New York, NY (HQ); New York City, NY, USA; San Francisco, CA; San Fransisco, California , USA; Miami, FL; Miami, Florida, USA",
+      "category": "new_grad",
+      "updated": "2026-12-16",
+      "ats": "ashby",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Ramp",
+      "slug": "ramp-business",
+      "sponsorUrl": "https://vistarapath.com/sponsors/ramp-business",
+      "title": "Applied Scientist Intern",
+      "url": "https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956",
+      "location": "New York, NY (HQ); New York City, NY, USA",
+      "category": "internship",
+      "updated": "2026-09-15",
+      "ats": "ashby",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Ramp",
+      "slug": "ramp-business",
+      "sponsorUrl": "https://vistarapath.com/sponsors/ramp-business",
+      "title": "Software Engineering Intern, Frontend",
+      "url": "https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74",
+      "location": "New York, NY (HQ); New York City, NY, USA",
+      "category": "internship",
+      "updated": "2026-09-24",
+      "ats": "ashby",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Ramp",
+      "slug": "ramp-business",
+      "sponsorUrl": "https://vistarapath.com/sponsors/ramp-business",
+      "title": "Software Engineering Intern, Backend",
+      "url": "https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04",
+      "location": "New York, NY (HQ); New York City, NY, USA",
+      "category": "internship",
+      "updated": "2026-04-09",
+      "ats": "ashby",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Ramp",
+      "slug": "ramp-business",
+      "sponsorUrl": "https://vistarapath.com/sponsors/ramp-business",
+      "title": "Software Engineering Intern, Android",
+      "url": "https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8",
+      "location": "New York, NY (HQ); New York City, NY, USA",
+      "category": "internship",
+      "updated": "2026-09-24",
+      "ats": "ashby",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Ramp",
+      "slug": "ramp-business",
+      "sponsorUrl": "https://vistarapath.com/sponsors/ramp-business",
+      "title": "Risk Strategy Intern",
+      "url": "https://jobs.ashbyhq.com/ramp/b87e898f-8d8b-447d-b3d5-9073ccf7d109",
+      "location": "New York, NY (HQ); New York City, NY, USA",
+      "category": "internship",
+      "updated": "2026-11-13",
+      "ats": "ashby",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Snowflake",
+      "slug": "snowflake",
+      "sponsorUrl": "https://vistarapath.com/sponsors/snowflake",
+      "title": "AI Research Scientist, New Grad – Agents & Reinforcement Learning",
+      "url": "https://jobs.ashbyhq.com/snowflake/1bad12df-f443-426f-9d09-e96fc780d698",
+      "location": "Bellevue, Washington, United States",
+      "category": "new_grad",
+      "updated": "2026-09-03",
+      "ats": "ashby",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Snowflake",
+      "slug": "snowflake",
+      "sponsorUrl": "https://vistarapath.com/sponsors/snowflake",
+      "title": "Product Management Intern (Summer 2027)",
+      "url": "https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf",
+      "location": "Menlo Park, California, United States",
+      "category": "internship",
+      "updated": "2026-11-24",
+      "ats": "ashby",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Snowflake",
+      "slug": "snowflake",
+      "sponsorUrl": "https://vistarapath.com/sponsors/snowflake",
+      "title": "Sales Development Representative Intern (Summer 2027, Atlanta)",
+      "url": "https://jobs.ashbyhq.com/snowflake/5aabf6e6-22e2-43c3-89f7-b3202e2d655b",
+      "location": "Atlanta, Georgia, United States",
+      "category": "internship",
+      "updated": "2026-11-30",
+      "ats": "ashby",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Affirm",
+      "slug": "affirm",
+      "sponsorUrl": "https://vistarapath.com/sponsors/affirm",
+      "title": "IT Engineer Intern (Summer 2027), Early Career",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8011375003",
+      "location": "San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-12-02",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Affirm",
+      "slug": "affirm",
+      "sponsorUrl": "https://vistarapath.com/sponsors/affirm",
+      "title": "Software Engineer, Early Career (NYC)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8008649003",
+      "location": "New York, New York, United States",
+      "category": "new_grad",
+      "updated": "2026-12-10",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Affirm",
+      "slug": "affirm",
+      "sponsorUrl": "https://vistarapath.com/sponsors/affirm",
+      "title": "Software Engineer, Early Career (SF)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8010617003",
+      "location": "San Francisco, California, United States",
+      "category": "new_grad",
+      "updated": "2026-12-10",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Affirm",
+      "slug": "affirm",
+      "sponsorUrl": "https://vistarapath.com/sponsors/affirm",
+      "title": "Software Engineer Intern (Summer 2027), Early Career",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
+      "location": "San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-12-02",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Affirm",
+      "slug": "affirm",
+      "sponsorUrl": "https://vistarapath.com/sponsors/affirm",
+      "title": "Software Engineer I, Backend",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
+      "location": "Remote US",
+      "category": "new_grad",
+      "updated": "2026-12-04",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Airbnb",
+      "slug": "airbnb",
+      "sponsorUrl": "https://vistarapath.com/sponsors/airbnb",
+      "title": "Legal Intern, Tax",
+      "url": "https://careers.airbnb.com/positions/8360382?gh_jid=8360382",
+      "location": "United States",
+      "category": "internship",
+      "updated": "2026-12-09",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Akuna Capital",
+      "slug": "akuna-capital",
+      "sponsorUrl": "https://vistarapath.com/sponsors/akuna-capital",
+      "title": "Junior Quantitative Developer & Strategist",
+      "url": "https://www.akunacapital.com/careers/job/8016687/?gh_jid=8016687",
+      "location": "Chicago, IL",
+      "category": "new_grad",
+      "updated": "2026-12-11",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Akuna Capital",
+      "slug": "akuna-capital",
+      "sponsorUrl": "https://vistarapath.com/sponsors/akuna-capital",
+      "title": "Junior Trader",
+      "url": "https://www.akunacapital.com/careers/job/7773141/?gh_jid=7773141",
+      "location": "Chicago",
+      "category": "new_grad",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Akuna Capital",
+      "slug": "akuna-capital",
+      "sponsorUrl": "https://vistarapath.com/sponsors/akuna-capital",
+      "title": "Quantitative Development & Strategy Intern, Summer 2027",
+      "url": "https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481",
+      "location": "Chicago, IL",
+      "category": "internship",
+      "updated": "2026-12-11",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Coinbase",
+      "slug": "coinbase",
+      "sponsorUrl": "https://vistarapath.com/sponsors/coinbase",
+      "title": "Accounting Intern",
+      "url": "https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991",
+      "location": "Hybrid - New York, NY",
+      "category": "internship",
+      "updated": "2026-11-19",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Block",
+      "slug": "block",
+      "sponsorUrl": "https://vistarapath.com/sponsors/block",
+      "title": "Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op)",
+      "url": "http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008",
+      "location": "Bay Area, CA, United States of America",
+      "category": "internship",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Coinbase",
+      "slug": "coinbase",
+      "sponsorUrl": "https://vistarapath.com/sponsors/coinbase",
+      "title": "Associate Product Manager Intern",
+      "url": "https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322",
+      "location": "Hybrid - San Francisco, CA",
+      "category": "internship",
+      "updated": "2026-09-08",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Akuna Capital",
+      "slug": "akuna-capital",
+      "sponsorUrl": "https://vistarapath.com/sponsors/akuna-capital",
+      "title": "Junior Quantitative Researcher",
+      "url": "https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541",
+      "location": "Chicago, IL",
+      "category": "new_grad",
+      "updated": "2026-12-11",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Coinbase",
+      "slug": "coinbase",
+      "sponsorUrl": "https://vistarapath.com/sponsors/coinbase",
+      "title": "Analytics Engineer Intern",
+      "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
+      "location": "Hybrid - New York, NY",
+      "category": "internship",
+      "updated": "2026-10-30",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Anthropic",
+      "slug": "anthropic",
+      "sponsorUrl": "https://vistarapath.com/sponsors/anthropic",
+      "title": "Associate Applied AI, Rotational Program",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
+      "location": "San Francisco, CA",
+      "category": "new_grad",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Coinbase",
+      "slug": "coinbase",
+      "sponsorUrl": "https://vistarapath.com/sponsors/coinbase",
+      "title": "Forward Deployed Engineer Intern (HR Technology)",
+      "url": "https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510",
+      "location": "Hybrid - New York, NY",
+      "category": "internship",
+      "updated": "2026-10-30",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Coinbase",
+      "slug": "coinbase",
+      "sponsorUrl": "https://vistarapath.com/sponsors/coinbase",
+      "title": "Internal Audit Intern",
+      "url": "https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432",
+      "location": "Hybrid - New York, NY",
+      "category": "internship",
+      "updated": "2026-10-30",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Coinbase",
+      "slug": "coinbase",
+      "sponsorUrl": "https://vistarapath.com/sponsors/coinbase",
+      "title": "Machine Learning Engineer Intern",
+      "url": "https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441",
+      "location": "Hybrid - San Francisco, CA",
+      "category": "internship",
+      "updated": "2026-10-30",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Coinbase",
+      "slug": "coinbase",
+      "sponsorUrl": "https://vistarapath.com/sponsors/coinbase",
+      "title": "Payment Risk Intern",
+      "url": "https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447",
+      "location": "Hybrid - New York, NY",
+      "category": "internship",
+      "updated": "2026-10-30",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Coinbase",
+      "slug": "coinbase",
+      "sponsorUrl": "https://vistarapath.com/sponsors/coinbase",
+      "title": "Institutional Operations Intern",
+      "url": "https://www.coinbase.com/careers/positions/8175569?gh_jid=8175569",
+      "location": "Hybrid - New York, NY",
+      "category": "internship",
+      "updated": "2026-11-10",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Coinbase",
+      "slug": "coinbase",
+      "sponsorUrl": "https://vistarapath.com/sponsors/coinbase",
+      "title": "People Analytics Intern",
+      "url": "https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517",
+      "location": "Hybrid - New York, NY",
+      "category": "internship",
+      "updated": "2026-10-30",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Coinbase",
+      "slug": "coinbase",
+      "sponsorUrl": "https://vistarapath.com/sponsors/coinbase",
+      "title": "Policy Intern",
+      "url": "https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556",
+      "location": "Hybrid - New York, NY",
+      "category": "internship",
+      "updated": "2026-11-26",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Coinbase",
+      "slug": "coinbase",
+      "sponsorUrl": "https://vistarapath.com/sponsors/coinbase",
+      "title": "Sales Intern",
+      "url": "https://www.coinbase.com/careers/positions/8187551?gh_jid=8187551",
+      "location": "Hybrid - New York, NY",
+      "category": "internship",
+      "updated": "2026-09-10",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Coinbase",
+      "slug": "coinbase",
+      "sponsorUrl": "https://vistarapath.com/sponsors/coinbase",
+      "title": "Security Engineer Intern",
+      "url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869",
+      "location": "Hybrid - New York, NY",
+      "category": "internship",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Coinbase",
+      "slug": "coinbase",
+      "sponsorUrl": "https://vistarapath.com/sponsors/coinbase",
+      "title": "Tax Information Reporting Intern",
+      "url": "https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241",
+      "location": "Hybrid - New York, NY",
+      "category": "internship",
+      "updated": "2026-10-30",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Coinbase",
+      "slug": "coinbase",
+      "sponsorUrl": "https://vistarapath.com/sponsors/coinbase",
+      "title": "Strategic Sourcing Intern",
+      "url": "https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084",
+      "location": "Hybrid - New York, NY",
+      "category": "internship",
+      "updated": "2026-11-19",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Coinbase",
+      "slug": "coinbase",
+      "sponsorUrl": "https://vistarapath.com/sponsors/coinbase",
+      "title": "Tax Operations Intern",
+      "url": "https://www.coinbase.com/careers/positions/8175453?gh_jid=8175453",
+      "location": "Hybrid - New York, NY",
+      "category": "internship",
+      "updated": "2026-11-19",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Datadog",
+      "slug": "datadog",
+      "sponsorUrl": "https://vistarapath.com/sponsors/datadog",
+      "title": "Sales Development Representative - Summer 2027 Graduates (Boston)",
+      "url": "https://careers.datadoghq.com/detail/8287316/?gh_jid=8287316",
+      "location": "Boston, Massachusetts, USA",
+      "category": "new_grad",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Datadog",
+      "slug": "datadog",
+      "sponsorUrl": "https://vistarapath.com/sponsors/datadog",
+      "title": "Sales Development Representative - Summer 2027 Graduates (Denver)",
+      "url": "https://careers.datadoghq.com/detail/8285486/?gh_jid=8285486",
+      "location": "Denver, Colorado, USA",
+      "category": "new_grad",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "DoorDash",
+      "slug": "doordash",
+      "sponsorUrl": "https://vistarapath.com/sponsors/doordash",
+      "title": "Applied Scientist, Experimentation — New Graduate PhD",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8294468",
+      "location": "California, CA; San Francisco, CA; Seattle, WA; New York,NY",
+      "category": "new_grad",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Datadog",
+      "slug": "datadog",
+      "sponsorUrl": "https://vistarapath.com/sponsors/datadog",
+      "title": "Sales Development Representative - Summer 2027 Graduates - LATAM Spanish Speaking",
+      "url": "https://careers.datadoghq.com/detail/8386199/?gh_jid=8386199",
+      "location": "Boston, Massachusetts, USA",
+      "category": "new_grad",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Datadog",
+      "slug": "datadog",
+      "sponsorUrl": "https://vistarapath.com/sponsors/datadog",
+      "title": "Sales Development Representative - Summer 2027 Graduates - LATAM Portuguese Speaking",
+      "url": "https://careers.datadoghq.com/detail/8386590/?gh_jid=8386590",
+      "location": "Boston, Massachusetts, USA",
+      "category": "new_grad",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "DoorDash",
+      "slug": "doordash",
+      "sponsorUrl": "https://vistarapath.com/sponsors/doordash",
+      "title": "Drone Operations, Intern - Labs (Summer 2027)",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8312381",
+      "location": "San Francisco, CA",
+      "category": "internship",
+      "updated": "2026-12-16",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "DoorDash",
+      "slug": "doordash",
+      "sponsorUrl": "https://vistarapath.com/sponsors/doordash",
+      "title": "Machine Learning Intern (Masters) - Summer 2027",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8204111",
+      "location": "San Francisco, CA; Sunnyvale, CA; New York City, NY; Seattle, WA",
+      "category": "internship",
+      "updated": "2026-12-16",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "DoorDash",
+      "slug": "doordash",
+      "sponsorUrl": "https://vistarapath.com/sponsors/doordash",
+      "title": "Electrical Engineer, Intern - Labs (Summer 2027)",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8274095",
+      "location": "Oakland, CA",
+      "category": "internship",
+      "updated": "2026-12-16",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "DoorDash",
+      "slug": "doordash",
+      "sponsorUrl": "https://vistarapath.com/sponsors/doordash",
+      "title": "Machine Learning Intern (PhD) - Summer 2027",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8233953",
+      "location": "San Francisco, CA; Sunnyvale, CA; New York City, NY; Seattle, WA",
+      "category": "internship",
+      "updated": "2026-12-16",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "DoorDash",
+      "slug": "doordash",
+      "sponsorUrl": "https://vistarapath.com/sponsors/doordash",
+      "title": "Mechanical Engineering, Intern - Labs (Summer 2027)",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8313401",
+      "location": "Oakland, CA",
+      "category": "internship",
+      "updated": "2026-12-16",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "DoorDash",
+      "slug": "doordash",
+      "sponsorUrl": "https://vistarapath.com/sponsors/doordash",
+      "title": "Operations Research Intern (PhD), Summer 2027",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8273965",
+      "location": "Sunnyvale, CA",
+      "category": "internship",
+      "updated": "2026-12-16",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "DoorDash",
+      "slug": "doordash",
+      "sponsorUrl": "https://vistarapath.com/sponsors/doordash",
+      "title": "Product Design, Entry-Level (2027 start)",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8188161",
+      "location": "New York City, NY; San Francisco, CA",
+      "category": "new_grad",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "DoorDash",
+      "slug": "doordash",
+      "sponsorUrl": "https://vistarapath.com/sponsors/doordash",
+      "title": "Software Engineer, Intern (Summer 2027) - US",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8171041",
+      "location": "New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA",
+      "category": "internship",
+      "updated": "2026-12-16",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "DoorDash",
+      "slug": "doordash",
+      "sponsorUrl": "https://vistarapath.com/sponsors/doordash",
+      "title": "Product Design, Intern (Summer 2027)",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8176863",
+      "location": "New York City, NY; San Francisco, CA",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "DoorDash",
+      "slug": "doordash",
+      "sponsorUrl": "https://vistarapath.com/sponsors/doordash",
+      "title": "Software Engineer I, Entry-Level (Graduation Date: Fall 2026-Summer 2027) - US",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8163709",
+      "location": "Los Angeles, CA; New York, NY; San Francisco, CA; Sunnyvale, CA; Seattle, WA",
+      "category": "new_grad",
+      "updated": "2026-12-16",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "DoorDash",
+      "slug": "doordash",
+      "sponsorUrl": "https://vistarapath.com/sponsors/doordash",
+      "title": "Software Engineer, Intern - Labs (Summer 2027)",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774",
+      "location": "San Francisco, CA; Sunnyvale, CA",
+      "category": "internship",
+      "updated": "2026-12-16",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Duolingo",
+      "slug": "duolingo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/duolingo",
+      "title": "AI Research Intern (PhD)",
+      "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
+      "location": "New York, NY; Pittsburgh, PA",
+      "category": "internship",
+      "updated": "2026-12-11",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Duolingo",
+      "slug": "duolingo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/duolingo",
+      "title": "Data Scientist, Intern (PhD)",
+      "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
+      "location": "New York, NY; Pittsburgh, PA",
+      "category": "internship",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Duolingo",
+      "slug": "duolingo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/duolingo",
+      "title": "Motion Designer Thrive Intern",
+      "url": "https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002",
+      "location": "Detroit, MI",
+      "category": "internship",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Duolingo",
+      "slug": "duolingo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/duolingo",
+      "title": "Creative Technology, Thrive Intern",
+      "url": "https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002",
+      "location": "Pittsburgh, PA",
+      "category": "internship",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Duolingo",
+      "slug": "duolingo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/duolingo",
+      "title": "Technical Animator, Thrive Intern",
+      "url": "https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002",
+      "location": "Pittsburgh, PA",
+      "category": "internship",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Epic Games",
+      "slug": "epic-games",
+      "sponsorUrl": "https://vistarapath.com/sponsors/epic-games",
+      "title": "AI Programmer Intern",
+      "url": "https://epicgames.com/careers/jobs/6251540004?gh_jid=6251540004",
+      "location": "Cary,North Carolina,United States",
+      "category": "internship",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Epic Games",
+      "slug": "epic-games",
+      "sponsorUrl": "https://vistarapath.com/sponsors/epic-games",
+      "title": "Level Design Intern",
+      "url": "https://epicgames.com/careers/jobs/6148799004?gh_jid=6148799004",
+      "location": "Cary,North Carolina,United States",
+      "category": "internship",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Epic Games",
+      "slug": "epic-games",
+      "sponsorUrl": "https://vistarapath.com/sponsors/epic-games",
+      "title": "Player Marketing Intern (MBA)",
+      "url": "https://epicgames.com/careers/jobs/6218206004?gh_jid=6218206004",
+      "location": "Cary,North Carolina,United States",
+      "category": "internship",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Figma",
+      "slug": "figma",
+      "sponsorUrl": "https://vistarapath.com/sponsors/figma",
+      "title": "PhD Intern, AI Applied Scientist (2027)",
+      "url": "https://boards.greenhouse.io/figma/jobs/6207801004?gh_jid=6207801004",
+      "location": "San Francisco, CA • New York, NY",
+      "category": "internship",
+      "updated": "2026-10-27",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Figma",
+      "slug": "figma",
+      "sponsorUrl": "https://vistarapath.com/sponsors/figma",
+      "title": "PhD Intern, Data Science (2027)",
+      "url": "https://boards.greenhouse.io/figma/jobs/6200626004?gh_jid=6200626004",
+      "location": "San Francisco, CA • New York, NY",
+      "category": "internship",
+      "updated": "2026-10-27",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Figma",
+      "slug": "figma",
+      "sponsorUrl": "https://vistarapath.com/sponsors/figma",
+      "title": "PhD Intern, Security Engineer (2027)",
+      "url": "https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004",
+      "location": "San Francisco, CA • New York, NY",
+      "category": "internship",
+      "updated": "2026-10-29",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Figma",
+      "slug": "figma",
+      "sponsorUrl": "https://vistarapath.com/sponsors/figma",
+      "title": "Product Design Intern (2027)",
+      "url": "https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004",
+      "location": "San Francisco, CA • New York, NY",
+      "category": "internship",
+      "updated": "2026-10-27",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Figma",
+      "slug": "figma",
+      "sponsorUrl": "https://vistarapath.com/sponsors/figma",
+      "title": "Software Engineer Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004",
+      "location": "San Francisco, CA • New York, NY",
+      "category": "internship",
+      "updated": "2026-10-27",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Flexport",
+      "slug": "flexport",
+      "sponsorUrl": "https://vistarapath.com/sponsors/flexport",
+      "title": "Inbound Sales Development Representative - New Grad",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/5850324",
+      "location": "Chicago, Illinois, United States",
+      "category": "new_grad",
+      "updated": "2026-12-09",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Flexport",
+      "slug": "flexport",
+      "sponsorUrl": "https://vistarapath.com/sponsors/flexport",
+      "title": "Rotational Development Program",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8224715",
+      "location": "Los Angeles, California, United States; New York City, New York, United States",
+      "category": "new_grad",
+      "updated": "2026-11-09",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Flexport",
+      "slug": "flexport",
+      "sponsorUrl": "https://vistarapath.com/sponsors/flexport",
+      "title": "Sales Development Representative - New Grad",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8084127",
+      "location": "Chicago, Illinois, United States",
+      "category": "new_grad",
+      "updated": "2026-12-09",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Flexport",
+      "slug": "flexport",
+      "sponsorUrl": "https://vistarapath.com/sponsors/flexport",
+      "title": "Rotational Development Program",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8353044",
+      "location": "Atlanta, Georgia, United States; Dallas, Texas, United States",
+      "category": "new_grad",
+      "updated": "2026-11-09",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "IMC",
+      "slug": "imc-americas",
+      "sponsorUrl": "https://vistarapath.com/sponsors/imc-americas",
+      "title": "2027 Launchpad Software Engineer Program",
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5039502101",
+      "location": "Chicago, United States",
+      "category": "new_grad",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "IMC",
+      "slug": "imc-americas",
+      "sponsorUrl": "https://vistarapath.com/sponsors/imc-americas",
+      "title": "2027 Launchpad Quant Trading Program",
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5040483101",
+      "location": "Chicago, United States",
+      "category": "new_grad",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "IMC",
+      "slug": "imc-americas",
+      "sponsorUrl": "https://vistarapath.com/sponsors/imc-americas",
+      "title": "Deep Learning Research Intern - Summer 2027 - New York",
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4907430101",
+      "location": "New York, United States",
+      "category": "internship",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "IMC",
+      "slug": "imc-americas",
+      "sponsorUrl": "https://vistarapath.com/sponsors/imc-americas",
+      "title": "Machine Learning Engineer Intern - Summer 2027",
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4962456101",
+      "location": "New York, United States",
+      "category": "internship",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "IMC",
+      "slug": "imc-americas",
+      "sponsorUrl": "https://vistarapath.com/sponsors/imc-americas",
+      "title": "Quantitative Research Intern (BS/MS) - Summer 2027",
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4907399101",
+      "location": "Chicago, United States",
+      "category": "internship",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "IMC",
+      "slug": "imc-americas",
+      "sponsorUrl": "https://vistarapath.com/sponsors/imc-americas",
+      "title": "Quantitative Research Intern (PhD) - Summer 2027",
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4907400101",
+      "location": "Chicago, United States",
+      "category": "internship",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "IMC",
+      "slug": "imc-americas",
+      "sponsorUrl": "https://vistarapath.com/sponsors/imc-americas",
+      "title": "Software Engineer, Early Career",
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4796143101",
+      "location": "Chicago, United States",
+      "category": "new_grad",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "IMC",
+      "slug": "imc-americas",
+      "sponsorUrl": "https://vistarapath.com/sponsors/imc-americas",
+      "title": "Research Analyst Intern - Summer 2027",
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4823946101",
+      "location": "Chicago, United States",
+      "category": "internship",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Instacart",
+      "slug": "instacart",
+      "sponsorUrl": "https://vistarapath.com/sponsors/instacart",
+      "title": "Data Science PhD Intern",
+      "url": "https://instacart.careers/job/?gh_jid=8488275",
+      "location": "United States - Remote",
+      "category": "internship",
+      "updated": "2026-12-16",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Instacart",
+      "slug": "instacart",
+      "sponsorUrl": "https://vistarapath.com/sponsors/instacart",
+      "title": "Machine Learning Engineer, PhD Intern",
+      "url": "https://instacart.careers/job/?gh_jid=8487902",
+      "location": "United States - Remote",
+      "category": "internship",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Instacart",
+      "slug": "instacart",
+      "sponsorUrl": "https://vistarapath.com/sponsors/instacart",
+      "title": "Machine Learning PhD Intern, Economics",
+      "url": "https://instacart.careers/job/?gh_jid=8487972",
+      "location": "United States - Remote",
+      "category": "internship",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Jump Trading",
+      "slug": "jump-operations",
+      "sponsorUrl": "https://vistarapath.com/sponsors/jump-operations",
+      "title": "Campus Systems Engineer (Full-Time)",
+      "url": "https://www.jumptrading.com/hr/job?gh_jid=8008112",
+      "location": "Chicago",
+      "category": "new_grad",
+      "updated": "2026-08-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Jump Trading",
+      "slug": "jump-operations",
+      "sponsorUrl": "https://vistarapath.com/sponsors/jump-operations",
+      "title": "Campus Data Engineer (Intern)",
+      "url": "https://www.jumptrading.com/hr/job?gh_jid=8002998",
+      "location": "Chicago",
+      "category": "internship",
+      "updated": "2026-08-14",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Jump Trading",
+      "slug": "jump-operations",
+      "sponsorUrl": "https://vistarapath.com/sponsors/jump-operations",
+      "title": "Campus Systems Engineer (Intern)",
+      "url": "https://www.jumptrading.com/hr/job?gh_jid=8007788",
+      "location": "Chicago",
+      "category": "internship",
+      "updated": "2026-08-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Lyft",
+      "slug": "lyft",
+      "sponsorUrl": "https://vistarapath.com/sponsors/lyft",
+      "title": "Applied Scientist Intern, PhD (Summer 2027)",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002",
+      "location": "San Francisco, CA",
+      "category": "internship",
+      "updated": "2026-12-14",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Lyft",
+      "slug": "lyft",
+      "sponsorUrl": "https://vistarapath.com/sponsors/lyft",
+      "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+      "location": "New York, NY",
+      "category": "internship",
+      "updated": "2026-12-14",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Flexport",
+      "slug": "flexport",
+      "sponsorUrl": "https://vistarapath.com/sponsors/flexport",
+      "title": "Rotational Development Program",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8172300",
+      "location": "Chicago, Illinois, United States; Los Angeles, California, United States",
+      "category": "new_grad",
+      "updated": "2026-11-09",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Lyft",
+      "slug": "lyft",
+      "sponsorUrl": "https://vistarapath.com/sponsors/lyft",
+      "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+      "location": "San Francisco, CA",
+      "category": "internship",
+      "updated": "2026-12-14",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Lyft",
+      "slug": "lyft",
+      "sponsorUrl": "https://vistarapath.com/sponsors/lyft",
+      "title": "PhD Machine Learning Software Engineer Intern (Summer 2027)",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002",
+      "location": "San Francisco, CA",
+      "category": "internship",
+      "updated": "2026-12-14",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "MongoDB",
+      "slug": "mongodb",
+      "sponsorUrl": "https://vistarapath.com/sponsors/mongodb",
+      "title": "2027 - Finance Intern, San Francisco",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8462946",
+      "location": "San Francisco",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "MongoDB",
+      "slug": "mongodb",
+      "sponsorUrl": "https://vistarapath.com/sponsors/mongodb",
+      "title": "2027 - Tax Intern, New York City",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8462947",
+      "location": "New York City",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "MongoDB",
+      "slug": "mongodb",
+      "sponsorUrl": "https://vistarapath.com/sponsors/mongodb",
+      "title": "2027 - AI and People Transformation Intern, NYC",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
+      "location": "New York City",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Neuralink",
+      "slug": "neuralink",
+      "sponsorUrl": "https://vistarapath.com/sponsors/neuralink",
+      "title": "Digital IC Design Engineer Intern",
+      "url": "https://boards.greenhouse.io/neuralink/jobs/7090489003?gh_jid=7090489003",
+      "location": "South San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-11-06",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Neuralink",
+      "slug": "neuralink",
+      "sponsorUrl": "https://vistarapath.com/sponsors/neuralink",
+      "title": "Electrical Engineer Intern, Robotics and Surgery Engineering",
+      "url": "https://boards.greenhouse.io/neuralink/jobs/6607398003?gh_jid=6607398003",
+      "location": "South San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-11-06",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Neuralink",
+      "slug": "neuralink",
+      "sponsorUrl": "https://vistarapath.com/sponsors/neuralink",
+      "title": "Analog and Mixed-Signal IC Design Engineer Intern",
+      "url": "https://boards.greenhouse.io/neuralink/jobs/7565469003?gh_jid=7565469003",
+      "location": "South San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-11-06",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Neuralink",
+      "slug": "neuralink",
+      "sponsorUrl": "https://vistarapath.com/sponsors/neuralink",
+      "title": "Electrical Engineer Intern, Implant Embedded Systems",
+      "url": "https://boards.greenhouse.io/neuralink/jobs/7702527003?gh_jid=7702527003",
+      "location": "Austin, Texas, United States; South San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-12-03",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Neuralink",
+      "slug": "neuralink",
+      "sponsorUrl": "https://vistarapath.com/sponsors/neuralink",
+      "title": "Electrical Test Engineer Intern",
+      "url": "https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003",
+      "location": "South San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-11-24",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Neuralink",
+      "slug": "neuralink",
+      "sponsorUrl": "https://vistarapath.com/sponsors/neuralink",
+      "title": "Embedded Software Engineer Intern, Implant Embedded Systems",
+      "url": "https://boards.greenhouse.io/neuralink/jobs/6283663003?gh_jid=6283663003",
+      "location": "Austin, Texas, United States; South San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-11-06",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Neuralink",
+      "slug": "neuralink",
+      "sponsorUrl": "https://vistarapath.com/sponsors/neuralink",
+      "title": "Firmware Engineer Intern, Robotics and Surgery Engineering",
+      "url": "https://boards.greenhouse.io/neuralink/jobs/6648992003?gh_jid=6648992003",
+      "location": "South San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-11-06",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Neuralink",
+      "slug": "neuralink",
+      "sponsorUrl": "https://vistarapath.com/sponsors/neuralink",
+      "title": "Histopathology Intern",
+      "url": "https://boards.greenhouse.io/neuralink/jobs/8020751003?gh_jid=8020751003",
+      "location": "Austin, Texas, United States",
+      "category": "internship",
+      "updated": "2026-11-06",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Neuralink",
+      "slug": "neuralink",
+      "sponsorUrl": "https://vistarapath.com/sponsors/neuralink",
+      "title": "Manufacturing Intern, Surgery & Robot Hardware",
+      "url": "https://boards.greenhouse.io/neuralink/jobs/7666761003?gh_jid=7666761003",
+      "location": "South San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-11-06",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Neuralink",
+      "slug": "neuralink",
+      "sponsorUrl": "https://vistarapath.com/sponsors/neuralink",
+      "title": "Machine Learning Engineer Intern",
+      "url": "https://boards.greenhouse.io/neuralink/jobs/6594261003?gh_jid=6594261003",
+      "location": "Austin, Texas, United States; South San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-11-25",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Neuralink",
+      "slug": "neuralink",
+      "sponsorUrl": "https://vistarapath.com/sponsors/neuralink",
+      "title": "Mechanical Engineering Intern, Robotics and Surgery Engineering",
+      "url": "https://boards.greenhouse.io/neuralink/jobs/6514169003?gh_jid=6514169003",
+      "location": "South San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-11-06",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Neuralink",
+      "slug": "neuralink",
+      "sponsorUrl": "https://vistarapath.com/sponsors/neuralink",
+      "title": "Mechanical Engineering Intern, Brain Interfaces",
+      "url": "https://boards.greenhouse.io/neuralink/jobs/6545426003?gh_jid=6545426003",
+      "location": "Austin, Texas, United States; South San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-11-06",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Neuralink",
+      "slug": "neuralink",
+      "sponsorUrl": "https://vistarapath.com/sponsors/neuralink",
+      "title": "Robot Optics Intern",
+      "url": "https://boards.greenhouse.io/neuralink/jobs/6576326003?gh_jid=6576326003",
+      "location": "Austin, Texas, United States; South San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-11-06",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Neuralink",
+      "slug": "neuralink",
+      "sponsorUrl": "https://vistarapath.com/sponsors/neuralink",
+      "title": "Software Engineer Intern, BCI Applications",
+      "url": "https://boards.greenhouse.io/neuralink/jobs/6594422003?gh_jid=6594422003",
+      "location": "Austin, Texas, United States; South San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-11-06",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Neuralink",
+      "slug": "neuralink",
+      "sponsorUrl": "https://vistarapath.com/sponsors/neuralink",
+      "title": "Neuroengineer Intern",
+      "url": "https://boards.greenhouse.io/neuralink/jobs/7483748003?gh_jid=7483748003",
+      "location": "South San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-11-06",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Neuralink",
+      "slug": "neuralink",
+      "sponsorUrl": "https://vistarapath.com/sponsors/neuralink",
+      "title": "Software Engineer Intern, Implant",
+      "url": "https://boards.greenhouse.io/neuralink/jobs/6569018003?gh_jid=6569018003",
+      "location": "Austin, Texas, United States; South San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-11-30",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Optiver",
+      "slug": "optiver-services",
+      "sponsorUrl": "https://vistarapath.com/sponsors/optiver-services",
+      "title": "FPGA Engineer Intern (Summer 2027 - Austin)",
+      "url": "https://www.optiver.com/join-us/jobs/8641352002/?gh_jid=8641352002",
+      "location": "Austin, Texas, United States",
+      "category": "internship",
+      "updated": "2026-12-10",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Neuralink",
+      "slug": "neuralink",
+      "sponsorUrl": "https://vistarapath.com/sponsors/neuralink",
+      "title": "Software Engineer Intern, Infrastructure",
+      "url": "https://boards.greenhouse.io/neuralink/jobs/5469298003?gh_jid=5469298003",
+      "location": "South San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-11-06",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Neuralink",
+      "slug": "neuralink",
+      "sponsorUrl": "https://vistarapath.com/sponsors/neuralink",
+      "title": "Software Engineer Intern, Internal Apps",
+      "url": "https://boards.greenhouse.io/neuralink/jobs/6083322003?gh_jid=6083322003",
+      "location": "Austin, Texas, United States; South San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-11-06",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Neuralink",
+      "slug": "neuralink",
+      "sponsorUrl": "https://vistarapath.com/sponsors/neuralink",
+      "title": "Software Engineer Intern, Robotics",
+      "url": "https://boards.greenhouse.io/neuralink/jobs/5469305003?gh_jid=5469305003",
+      "location": "Austin, Texas, United States; South San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-11-06",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Optiver",
+      "slug": "optiver-services",
+      "sponsorUrl": "https://vistarapath.com/sponsors/optiver-services",
+      "title": "Graduate Quantitative Researcher, PhD (2027 Start)",
+      "url": "https://www.optiver.com/join-us/jobs/8451763002/?gh_jid=8451763002",
+      "location": "Austin, Texas, United States",
+      "category": "new_grad",
+      "updated": "2026-12-10",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Optiver",
+      "slug": "optiver-services",
+      "sponsorUrl": "https://vistarapath.com/sponsors/optiver-services",
+      "title": "Graduate FPGA Engineer (2027 Start - Chicago)",
+      "url": "https://www.optiver.com/join-us/jobs/8402079002/?gh_jid=8402079002",
+      "location": "Chicago, Illinois, United States",
+      "category": "new_grad",
+      "updated": "2026-12-10",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Pinterest",
+      "slug": "pinterest",
+      "sponsorUrl": "https://vistarapath.com/sponsors/pinterest",
+      "title": "Master's Data Science Internship 2027 (USA)",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138097",
+      "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Optiver",
+      "slug": "optiver-services",
+      "sponsorUrl": "https://vistarapath.com/sponsors/optiver-services",
+      "title": "Graduate Quantitative Researcher, PhD (2027 Start)",
+      "url": "https://www.optiver.com/join-us/jobs/8451762002/?gh_jid=8451762002",
+      "location": "Chicago, Illinois, United States",
+      "category": "new_grad",
+      "updated": "2026-12-10",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Optiver",
+      "slug": "optiver-services",
+      "sponsorUrl": "https://vistarapath.com/sponsors/optiver-services",
+      "title": "FPGA Engineer Intern (Summer 2027 - Chicago)",
+      "url": "https://www.optiver.com/join-us/jobs/8402114002/?gh_jid=8402114002",
+      "location": "Chicago, Illinois, United States",
+      "category": "internship",
+      "updated": "2026-12-10",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Pinterest",
+      "slug": "pinterest",
+      "sponsorUrl": "https://vistarapath.com/sponsors/pinterest",
+      "title": "PhD Data Science Internship 2027 (USA)",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140169",
+      "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Pinterest",
+      "slug": "pinterest",
+      "sponsorUrl": "https://vistarapath.com/sponsors/pinterest",
+      "title": "Master's Machine Learning Internship 2027 (USA)",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138090",
+      "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Pinterest",
+      "slug": "pinterest",
+      "sponsorUrl": "https://vistarapath.com/sponsors/pinterest",
+      "title": "PhD Machine Learning Internship 2027 (USA)",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140140",
+      "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Pinterest",
+      "slug": "pinterest",
+      "sponsorUrl": "https://vistarapath.com/sponsors/pinterest",
+      "title": "Product Manager Intern 2027 (USA)",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443069",
+      "location": "San Francisco, CA, US",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Pinterest",
+      "slug": "pinterest",
+      "sponsorUrl": "https://vistarapath.com/sponsors/pinterest",
+      "title": "Sales Analytics Intern 2027 (USA)",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214783",
+      "location": "San Francisco, CA, US",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Pinterest",
+      "slug": "pinterest",
+      "sponsorUrl": "https://vistarapath.com/sponsors/pinterest",
+      "title": "Software Engineer Intern, AI Enablement (USA)",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
+      "location": "San Francisco, CA, US; Seattle, WA, US",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Pinterest",
+      "slug": "pinterest",
+      "sponsorUrl": "https://vistarapath.com/sponsors/pinterest",
+      "title": "UX Quantitative Research Intern (USA)",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140217",
+      "location": "San Francisco, CA, US; Seattle, WA, US; New York, NY, US",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Point72",
+      "slug": "point72",
+      "sponsorUrl": "https://vistarapath.com/sponsors/point72",
+      "title": "2027 Summer Internship - Fundamental Researcher, Canvas",
+      "url": "https://boards.greenhouse.io/point72/jobs/8885693002?gh_jid=8885693002",
+      "location": "New York, NY",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Point72",
+      "slug": "point72",
+      "sponsorUrl": "https://vistarapath.com/sponsors/point72",
+      "title": "2027 Summer Internship - MS/PhD Data Scientist, Proprietary Research",
+      "url": "https://boards.greenhouse.io/point72/jobs/8885299002?gh_jid=8885299002",
+      "location": "New York, NY",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Point72",
+      "slug": "point72",
+      "sponsorUrl": "https://vistarapath.com/sponsors/point72",
+      "title": "2027 Summer Internship - Sector Analyst, Proprietary Research",
+      "url": "https://boards.greenhouse.io/point72/jobs/8885715002?gh_jid=8885715002",
+      "location": "New York, NY",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Point72",
+      "slug": "point72",
+      "sponsorUrl": "https://vistarapath.com/sponsors/point72",
+      "title": "2027 Summer Internship – Software Engineer",
+      "url": "https://boards.greenhouse.io/point72/jobs/8885733002?gh_jid=8885733002",
+      "location": "New York, NY",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Optiver",
+      "slug": "optiver-services",
+      "sponsorUrl": "https://vistarapath.com/sponsors/optiver-services",
+      "title": "Graduate Quantitative Researcher, PhD (2027 Start)",
+      "url": "https://www.optiver.com/join-us/jobs/8451764002/?gh_jid=8451764002",
+      "location": "New York, New York",
+      "category": "new_grad",
+      "updated": "2026-12-10",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Pinterest",
+      "slug": "pinterest",
+      "sponsorUrl": "https://vistarapath.com/sponsors/pinterest",
+      "title": "Solutions Engineer Intern 2027 (USA)",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214788",
+      "location": "San Francisco, CA, US",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Point72",
+      "slug": "point72",
+      "sponsorUrl": "https://vistarapath.com/sponsors/point72",
+      "title": "2027 Summer Internship - Investment Services",
+      "url": "https://boards.greenhouse.io/point72/jobs/8811167002?gh_jid=8811167002",
+      "location": "New York, New York, United States, Stamford, Connecticut, United States",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Point72",
+      "slug": "point72",
+      "sponsorUrl": "https://vistarapath.com/sponsors/point72",
+      "title": "2028 Point72 Academy Investment Analyst Summer Internship Program - US",
+      "url": "https://boards.greenhouse.io/point72/jobs/8876354002?gh_jid=8876354002",
+      "location": "United States",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Point72",
+      "slug": "point72",
+      "sponsorUrl": "https://vistarapath.com/sponsors/point72",
+      "title": "Machine Learning Researcher - Intern",
+      "url": "https://boards.greenhouse.io/point72/jobs/7302611002?gh_jid=7302611002",
+      "location": "New York",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Point72",
+      "slug": "point72",
+      "sponsorUrl": "https://vistarapath.com/sponsors/point72",
+      "title": "Quantitative Research Intern",
+      "url": "https://boards.greenhouse.io/point72/jobs/7297667002?gh_jid=7297667002",
+      "location": "New York, Seattle",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Point72",
+      "slug": "point72",
+      "sponsorUrl": "https://vistarapath.com/sponsors/point72",
+      "title": "Quantitative Researcher Intern",
+      "url": "https://boards.greenhouse.io/point72/jobs/7586061002?gh_jid=7586061002",
+      "location": "New York",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Point72",
+      "slug": "point72",
+      "sponsorUrl": "https://vistarapath.com/sponsors/point72",
+      "title": "Quantitative Software Developer Intern",
+      "url": "https://boards.greenhouse.io/point72/jobs/7297666002?gh_jid=7297666002",
+      "location": "New York",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Point72",
+      "slug": "point72",
+      "sponsorUrl": "https://vistarapath.com/sponsors/point72",
+      "title": "Summer 2027 Quantitative Research Internship",
+      "url": "https://boards.greenhouse.io/point72/jobs/7297642002?gh_jid=7297642002",
+      "location": "New York",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Point72",
+      "slug": "point72",
+      "sponsorUrl": "https://vistarapath.com/sponsors/point72",
+      "title": "Quantitative Research Intern (NLP)",
+      "url": "https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002",
+      "location": "New York",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Riot Games",
+      "slug": "riot-games",
+      "sponsorUrl": "https://vistarapath.com/sponsors/riot-games",
+      "title": "Illustration Art Intern, Teamfight Tactics - Summer 2027",
+      "url": "https://www.riotgames.com/en/work-with-us/job/8356873?gh_jid=8356873",
+      "location": "Los Angeles, USA",
+      "category": "internship",
+      "updated": "2026-12-09",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Roblox",
+      "slug": "roblox",
+      "sponsorUrl": "https://vistarapath.com/sponsors/roblox",
+      "title": "[2027] Analytics Data Product Intern",
+      "url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779",
+      "location": "San Mateo, CA, United States",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Roblox",
+      "slug": "roblox",
+      "sponsorUrl": "https://vistarapath.com/sponsors/roblox",
+      "title": "[2027] Applied Scientist - PhD Intern",
+      "url": "https://careers.roblox.com/jobs/8242621?gh_jid=8242621",
+      "location": "San Mateo, CA, United States",
+      "category": "internship",
+      "updated": "2026-12-01",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Roblox",
+      "slug": "roblox",
+      "sponsorUrl": "https://vistarapath.com/sponsors/roblox",
+      "title": "[2027] Data Scientist - PhD Early Career - Economy",
+      "url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556",
+      "location": "San Mateo, CA, United States",
+      "category": "new_grad",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Roblox",
+      "slug": "roblox",
+      "sponsorUrl": "https://vistarapath.com/sponsors/roblox",
+      "title": "[2027] Data Scientist - PhD Early Career - Safety",
+      "url": "https://careers.roblox.com/jobs/8384186?gh_jid=8384186",
+      "location": "San Mateo, CA, United States",
+      "category": "new_grad",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Roblox",
+      "slug": "roblox",
+      "sponsorUrl": "https://vistarapath.com/sponsors/roblox",
+      "title": "[2027] Data Scientist - PhD Intern",
+      "url": "https://careers.roblox.com/jobs/8242619?gh_jid=8242619",
+      "location": "San Mateo, CA, United States",
+      "category": "internship",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Roblox",
+      "slug": "roblox",
+      "sponsorUrl": "https://vistarapath.com/sponsors/roblox",
+      "title": "[2027] Frontend Software Engineer, Early Career",
+      "url": "https://careers.roblox.com/jobs/8430269?gh_jid=8430269",
+      "location": "San Mateo, CA, United States",
+      "category": "new_grad",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Roblox",
+      "slug": "roblox",
+      "sponsorUrl": "https://vistarapath.com/sponsors/roblox",
+      "title": "[2027] Machine Learning Engineer, Early Career",
+      "url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
+      "location": "San Mateo, CA, United States",
+      "category": "new_grad",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Roblox",
+      "slug": "roblox",
+      "sponsorUrl": "https://vistarapath.com/sponsors/roblox",
+      "title": "[2027] Software Engineer, Early Career",
+      "url": "https://careers.roblox.com/jobs/8072244?gh_jid=8072244",
+      "location": "San Mateo, CA, United States",
+      "category": "new_grad",
+      "updated": "2026-12-16",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Roblox",
+      "slug": "roblox",
+      "sponsorUrl": "https://vistarapath.com/sponsors/roblox",
+      "title": "[2027] Security Software Engineer, Early Career",
+      "url": "https://careers.roblox.com/jobs/8431693?gh_jid=8431693",
+      "location": "San Mateo, CA, United States",
+      "category": "new_grad",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "Capital Markets Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892",
+      "location": "New York, NY",
+      "category": "internship",
+      "updated": "2026-12-01",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "Corporate and Commercial Legal Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840",
+      "location": "Washington, DC",
+      "category": "internship",
+      "updated": "2026-12-01",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "Corporate Systems Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411",
+      "location": "Menlo Park, CA",
+      "category": "internship",
+      "updated": "2026-12-01",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "Corporate Treasury Operations Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835",
+      "location": "New York, NY; Washington, DC",
+      "category": "internship",
+      "updated": "2026-12-01",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "Crypto Compliance Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058",
+      "location": "New York, NY",
+      "category": "internship",
+      "updated": "2026-12-01",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "Crypto Legal Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792",
+      "location": "Washington, DC",
+      "category": "internship",
+      "updated": "2026-12-01",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "Enterprise Risk Management Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861",
+      "location": "Washington, DC",
+      "category": "internship",
+      "updated": "2026-12-01",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "Enterprise Security Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
+      "location": "Menlo Park, CA",
+      "category": "internship",
+      "updated": "2026-12-01",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "Crypto Partnership Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710",
+      "location": "New York, NY",
+      "category": "internship",
+      "updated": "2026-12-10",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "External Affairs Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292",
+      "location": "New York, NY; Washington, DC",
+      "category": "internship",
+      "updated": "2026-12-01",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "Finance and Strategy Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830",
+      "location": "Menlo Park, CA; New York, NY",
+      "category": "internship",
+      "updated": "2026-12-01",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "Financial Analyst Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220",
+      "location": "New York, NY",
+      "category": "internship",
+      "updated": "2026-12-01",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "Financial Reporting Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675",
+      "location": "Menlo Park, CA",
+      "category": "internship",
+      "updated": "2026-12-11",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "Internal Audit Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547",
+      "location": "Chicago, IL; Menlo Park, CA",
+      "category": "internship",
+      "updated": "2026-12-01",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "Government Affairs Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762",
+      "location": "Washington, DC",
+      "category": "internship",
+      "updated": "2026-12-01",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "Internal Communications Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429",
+      "location": "New York, NY",
+      "category": "internship",
+      "updated": "2026-12-01",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187",
+      "location": "Menlo Park, CA",
+      "category": "internship",
+      "updated": "2026-10-13",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "People Partner Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614",
+      "location": "New York, NY",
+      "category": "internship",
+      "updated": "2026-11-10",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Roblox",
+      "slug": "roblox",
+      "sponsorUrl": "https://vistarapath.com/sponsors/roblox",
+      "title": "[2027] Engine Software Engineer, Early Career",
+      "url": "https://careers.roblox.com/jobs/8435831?gh_jid=8435831",
+      "location": "San Mateo, CA, United States",
+      "category": "new_grad",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "Investor Relations Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891",
+      "location": "New York, NY",
+      "category": "internship",
+      "updated": "2026-12-01",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "Product Regulatory and Privacy Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091",
+      "location": "New York, NY; Washington, DC",
+      "category": "internship",
+      "updated": "2026-12-01",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "Software Engineering Intern, iOS (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
+      "location": "Menlo Park, CA",
+      "category": "internship",
+      "updated": "2026-12-01",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "Software Engineering Intern, Android (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961",
+      "location": "Menlo Park, CA; New York, NY",
+      "category": "internship",
+      "updated": "2026-12-14",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "Corporate Finance Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8357464?t=gh_src=&gh_jid=8357464",
+      "location": "New York, NY",
+      "category": "internship",
+      "updated": "2026-11-13",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Robinhood",
+      "slug": "robinhood-markets",
+      "sponsorUrl": "https://vistarapath.com/sponsors/robinhood-markets",
+      "title": "Product Design Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644",
+      "location": "New York, NY",
+      "category": "internship",
+      "updated": "2026-12-01",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Rubrik",
+      "slug": "rubrik",
+      "sponsorUrl": "https://vistarapath.com/sponsors/rubrik",
+      "title": "Product Growth Intern (MBA), Summer 2027",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8224424?gh_jid=8224424",
+      "location": "Palo Alto, CA",
+      "category": "internship",
+      "updated": "2026-12-14",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Rubrik",
+      "slug": "rubrik",
+      "sponsorUrl": "https://vistarapath.com/sponsors/rubrik",
+      "title": "Legal AI Extern, Spring 2027",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8473767?gh_jid=8473767",
+      "location": "Remote or Hybrid (Palo Alto, New York)",
+      "category": "internship",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Rubrik",
+      "slug": "rubrik",
+      "sponsorUrl": "https://vistarapath.com/sponsors/rubrik",
+      "title": "Product Management Intern (Identity Resilience), Summer 2027",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140",
+      "location": "Palo Alto, CA",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Rubrik",
+      "slug": "rubrik",
+      "sponsorUrl": "https://vistarapath.com/sponsors/rubrik",
+      "title": "Product Management Operations Intern (MBA), Summer 2027",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451",
+      "location": "Palo Alto, CA",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Rubrik",
+      "slug": "rubrik",
+      "sponsorUrl": "https://vistarapath.com/sponsors/rubrik",
+      "title": "Product Management Strategy Intern (MBA), Summer 2027",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434",
+      "location": "Palo Alto, CA",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Rubrik",
+      "slug": "rubrik",
+      "sponsorUrl": "https://vistarapath.com/sponsors/rubrik",
+      "title": "Sales Development Representative Internship, Summer 2027",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8398407?gh_jid=8398407",
+      "location": "Austin, TX",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Rubrik",
+      "slug": "rubrik",
+      "sponsorUrl": "https://vistarapath.com/sponsors/rubrik",
+      "title": "Software Engineering Intern, Summer 2027",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334",
+      "location": "Palo Alto, CA",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Samsara",
+      "slug": "samsara",
+      "sponsorUrl": "https://vistarapath.com/sponsors/samsara",
+      "title": "Electrical Engineering Co-Op",
+      "url": "https://www.samsara.com/company/careers/roles/8226608?gh_jid=8226608",
+      "location": "San Francisco - SF9",
+      "category": "internship",
+      "updated": "2026-12-02",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Samsara",
+      "slug": "samsara",
+      "sponsorUrl": "https://vistarapath.com/sponsors/samsara",
+      "title": "(New Grad) Account Development Representative II - Atlanta",
+      "url": "https://www.samsara.com/company/careers/roles/8094373?gh_jid=8094373",
+      "location": "Atlanta, Georgia, United States",
+      "category": "new_grad",
+      "updated": "2026-12-03",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Samsara",
+      "slug": "samsara",
+      "sponsorUrl": "https://vistarapath.com/sponsors/samsara",
+      "title": "(New Grad) Account Development Representative II - Phoenix",
+      "url": "https://www.samsara.com/company/careers/roles/8325054?gh_jid=8325054",
+      "location": "Phoenix, Arizona, United States",
+      "category": "new_grad",
+      "updated": "2026-12-09",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Scale AI",
+      "slug": "scale-ai",
+      "sponsorUrl": "https://vistarapath.com/sponsors/scale-ai",
+      "title": "Machine Learning Research Intern (Summer 2027)",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4735665005",
+      "location": "New York, NY; San Francisco, CA",
+      "category": "internship",
+      "updated": "2026-11-19",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Scale AI",
+      "slug": "scale-ai",
+      "sponsorUrl": "https://vistarapath.com/sponsors/scale-ai",
+      "title": "Software Engineer - New Grad",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005",
+      "location": "San Francisco, CA",
+      "category": "new_grad",
+      "updated": "2026-11-19",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Stripe",
+      "slug": "stripe",
+      "sponsorUrl": "https://vistarapath.com/sponsors/stripe",
+      "title": "Data Analyst, Intern",
+      "url": "https://stripe.com/jobs/search?gh_jid=8194291",
+      "location": "New York, Seattle, South San Francisco HQ",
+      "category": "internship",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Stripe",
+      "slug": "stripe",
+      "sponsorUrl": "https://vistarapath.com/sponsors/stripe",
+      "title": "Finance & Strategy Analyst Rotational Program",
+      "url": "https://stripe.com/jobs/search?gh_jid=8325189",
+      "location": "San Francisco",
+      "category": "new_grad",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Stripe",
+      "slug": "stripe",
+      "sponsorUrl": "https://vistarapath.com/sponsors/stripe",
+      "title": "Finance & Strategy Intern",
+      "url": "https://stripe.com/jobs/search?gh_jid=8496305",
+      "location": "San Francisco, New York",
+      "category": "internship",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Stripe",
+      "slug": "stripe",
+      "sponsorUrl": "https://vistarapath.com/sponsors/stripe",
+      "title": "PhD Data Scientist, Intern",
+      "url": "https://stripe.com/jobs/search?gh_jid=8194283",
+      "location": "New York, Seattle, South San Francisco HQ",
+      "category": "internship",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Stripe",
+      "slug": "stripe",
+      "sponsorUrl": "https://vistarapath.com/sponsors/stripe",
+      "title": "Master's Machine Learning Engineer, Intern",
+      "url": "https://stripe.com/jobs/search?gh_jid=8333074",
+      "location": "San Francisco, New York City, Seattle",
+      "category": "internship",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Stripe",
+      "slug": "stripe",
+      "sponsorUrl": "https://vistarapath.com/sponsors/stripe",
+      "title": "PhD Machine Learning Engineer, Intern",
+      "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+      "location": "San Francisco, New York City, Seattle",
+      "category": "internship",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Stripe",
+      "slug": "stripe",
+      "sponsorUrl": "https://vistarapath.com/sponsors/stripe",
+      "title": "Product Design Intern",
+      "url": "https://stripe.com/jobs/search?gh_jid=8332681",
+      "location": "San Francisco, Seattle, New York City",
+      "category": "internship",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Stripe",
+      "slug": "stripe",
+      "sponsorUrl": "https://vistarapath.com/sponsors/stripe",
+      "title": "Software Engineer, Intern (Summer)",
+      "url": "https://stripe.com/jobs/search?gh_jid=8128745",
+      "location": "San Francisco, Seattle, New York City",
+      "category": "internship",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Verkada",
+      "slug": "verkada",
+      "sponsorUrl": "https://vistarapath.com/sponsors/verkada",
+      "title": "Backend Software Engineering Intern 2027",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5210813007",
+      "location": "San Mateo, CA United States",
+      "category": "internship",
+      "updated": "2026-12-10",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Verkada",
+      "slug": "verkada",
+      "sponsorUrl": "https://vistarapath.com/sponsors/verkada",
+      "title": "Embedded Software Engineering Intern 2027",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5211595007",
+      "location": "San Mateo, CA United States",
+      "category": "internship",
+      "updated": "2026-12-10",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Stripe",
+      "slug": "stripe",
+      "sponsorUrl": "https://vistarapath.com/sponsors/stripe",
+      "title": "Software Engineer, New Grad",
+      "url": "https://stripe.com/jobs/search?gh_jid=8128744",
+      "location": "San Francisco, Seattle, New York",
+      "category": "new_grad",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Verkada",
+      "slug": "verkada",
+      "sponsorUrl": "https://vistarapath.com/sponsors/verkada",
+      "title": "Embedded Software Engineer - University Graduate 2027",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5298961007",
+      "location": "San Mateo, CA United States",
+      "category": "new_grad",
+      "updated": "2026-12-10",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Verkada",
+      "slug": "verkada",
+      "sponsorUrl": "https://vistarapath.com/sponsors/verkada",
+      "title": "Backend Software Engineer - University Graduate 2027",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5280545007",
+      "location": "San Mateo, CA United States",
+      "category": "new_grad",
+      "updated": "2026-12-10",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Verkada",
+      "slug": "verkada",
+      "sponsorUrl": "https://vistarapath.com/sponsors/verkada",
+      "title": "Security Software Engineering Intern 2027",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5213881007",
+      "location": "San Mateo, CA United States",
+      "category": "internship",
+      "updated": "2026-12-16",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Verkada",
+      "slug": "verkada",
+      "sponsorUrl": "https://vistarapath.com/sponsors/verkada",
+      "title": "Technical Support Engineering Intern - Spring 2027",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5056164007",
+      "location": "San Mateo, CA United States",
+      "category": "internship",
+      "updated": "2026-12-10",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Verkada",
+      "slug": "verkada",
+      "sponsorUrl": "https://vistarapath.com/sponsors/verkada",
+      "title": "Frontend Software Engineering Intern 2027",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5210942007",
+      "location": "San Mateo, CA United States",
+      "category": "internship",
+      "updated": "2026-12-10",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Verkada",
+      "slug": "verkada",
+      "sponsorUrl": "https://vistarapath.com/sponsors/verkada",
+      "title": "Technical Support Engineer - University Graduate 2026",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4715534007",
+      "location": "San Mateo, CA United States",
+      "category": "new_grad",
+      "updated": "2026-12-10",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Verkada",
+      "slug": "verkada",
+      "sponsorUrl": "https://vistarapath.com/sponsors/verkada",
+      "title": "Product Design Mechanical Engineer (Summer Co-op)",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5326620007",
+      "location": "San Mateo, CA United States",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Verkada",
+      "slug": "verkada",
+      "sponsorUrl": "https://vistarapath.com/sponsors/verkada",
+      "title": "Mobile Software Engineering Intern 2027",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5219131007",
+      "location": "San Mateo, CA United States",
+      "category": "internship",
+      "updated": "2026-12-10",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+      "location": "Mountain View, California, United States",
+      "category": "internship",
+      "updated": "2026-12-09",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Verkada",
+      "slug": "verkada",
+      "sponsorUrl": "https://vistarapath.com/sponsors/verkada",
+      "title": "Technical Support Engineer - University Graduate 2027",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5121488007",
+      "location": "San Mateo, CA United States",
+      "category": "new_grad",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, BS/MS, Software Engineer, Multiverse",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
+      "location": "San Francisco, California, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, BS/MS/PhD, Software Engineer, Eval Data Infra",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8257205",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, MBA, Operations Planning",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8165014",
+      "location": "San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, MBA, Strategic Finance",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8197014",
+      "location": "San Francisco, California, United States",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, MS/PhD, Conflict Behavior",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8210138",
+      "location": "Mountain View, California",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8279620",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
+      "location": "San Francisco, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model)",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8358262",
+      "location": "Mountain View, California, United States",
+      "category": "internship",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, MS/PhD, Research, Perception Foundation Models",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8257801",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+      "location": "Mountain View, California",
+      "category": "internship",
+      "updated": "2026-12-11",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, MS/PhD, Sensor Performance Engineer",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8319171",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, MS/PhD, Semantics",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8244128",
+      "location": "Mountain View, California, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, MS/PhD, Software Engineering, Onboard Software Integrity",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8234161",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, MS/PhD, Software Engineer, Onboard Developer Platform",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8240198",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, MS/PhD, Software Engineer, Sys Intel & Machine Learning",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8233746",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8471060",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-10",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, PhD, AI Foundations - Recipes",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8306841",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, PhD, Data Science",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8221956",
+      "location": "Mountain View, CA, USA; San Francisco, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, PhD, Driver Understanding and Evaluation, Large Model Evaluation",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8415223",
+      "location": "Mountain View, California, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
+      "location": "Mountain View, California",
+      "category": "internship",
+      "updated": "2026-12-11",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, PhD, Generative Sensor Simulation",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8414710",
+      "location": "Mountain View, California, United States",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, PhD, Machine Learning - Generative World Models & Controllable Simulation",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8351210",
+      "location": "Mountain View, California, United States",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, MS/PhD, Software/ML Engineer, Simulation",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8221851",
+      "location": "Mountain View, California, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, PhD, Machine Learning, Planning/Prediction",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8262154",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, PhD, Machine Learning Research, Planning/Prediction",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8237997",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, PhD, Machine Learning - World Models and RL Post-Training",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8283558",
+      "location": "Mountain View, California, United States",
+      "category": "internship",
+      "updated": "2026-12-10",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, PhD, Research, Behavior Post-training",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8289816",
+      "location": "Mountain View, CA, USA; San Francisco, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, PhD, Research, Multimodal LLM",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8418200",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, PhD, Research, Multimodal Foundation Models",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8306867",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, PhD, Research, Post Training",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8257006",
+      "location": "Mountain View, CA, USA; San Francisco, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-08",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, PhD, Research Scientist",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8337719",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, PhD, Research, RSI for Autonomous Driving",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8306779",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, PhD, Research Scientist, Foundation Models",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8227640",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8287385",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, PhD, Research Scientist, Visual Reasoning",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8292367",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, PhD, Research, VLM Harnesses for AV Planning",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8301854",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, PhD, Research, World Action Model",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8243732",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, PhD, Research, World Modeling Evaluation",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8265173",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8197899",
+      "location": "Mountain View, CA, USA",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    },
+    {
+      "company": "Waymo",
+      "slug": "waymo",
+      "sponsorUrl": "https://vistarapath.com/sponsors/waymo",
+      "title": "2027 Summer Intern, MBA, Salesforce Product Owner",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8198582",
+      "location": "Los Angeles, California, United States",
+      "category": "internship",
+      "updated": "2026-12-07",
+      "ats": "greenhouse",
+      "postingCheck": "no_blocker_in_posting"
+    }
+  ],
+  "filteredOut": [
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Deployment Strategist, Internship - US Government",
+      "url": "https://jobs.lever.co/palantir/a49d4181-a289-435a-b581-7f5af0497c8e",
+      "location": "Honolulu, HI, United States",
+      "category": "internship",
+      "updated": "2025-12-11",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Forward Deployed Software Engineer, New Grad - Intel, US Government",
+      "url": "https://jobs.lever.co/palantir/fbca0358-083a-4222-bdbb-3bd729b48382",
+      "location": "Washington, D.C., United States",
+      "category": "new_grad",
+      "updated": "2026-06-15",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Forward Deployed Software Engineer, New Grad - US Government",
+      "url": "https://jobs.lever.co/palantir/cbe90327-3e6e-451c-a54c-1d3cbcef5aeb",
+      "location": "Washington, D.C., United States",
+      "category": "new_grad",
+      "updated": "2022-06-30",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Forward Deployed Software Engineer, New Grad - US Government",
+      "url": "https://jobs.lever.co/palantir/d1ac83d0-e923-42a5-8e6d-58dd0cab25ca",
+      "location": "New York, NY, United States",
+      "category": "new_grad",
+      "updated": "2022-06-30",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Information Security Engineer, Internship",
+      "url": "https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb",
+      "location": "New York, NY, United States",
+      "category": "internship",
+      "updated": "2022-08-03",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Product Designer, Internship - US Government",
+      "url": "https://jobs.lever.co/palantir/8f7bbffa-92aa-4d25-9586-943b3322a27d",
+      "location": "New York, NY, United States",
+      "category": "internship",
+      "updated": "2025-08-12",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Product Designer, Internship - US Government",
+      "url": "https://jobs.lever.co/palantir/9db71277-3a9a-481b-a2a3-25c3125b0e8a",
+      "location": "Palo Alto, CA, United States",
+      "category": "internship",
+      "updated": "2026-07-31",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Product Designer, Internship - US Government",
+      "url": "https://jobs.lever.co/palantir/fa060d94-f85d-4d02-be58-b81787fe57e5",
+      "location": "Washington, D.C., United States",
+      "category": "internship",
+      "updated": "2024-08-19",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Product Designer, New Grad - US Government",
+      "url": "https://jobs.lever.co/palantir/25378ba0-db78-4c70-8174-a05ce514fc65",
+      "location": "Washington, D.C., United States",
+      "category": "new_grad",
+      "updated": "2024-01-02",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Product Designer, New Grad - US Government",
+      "url": "https://jobs.lever.co/palantir/32295454-6629-4f47-b11e-bbd7f5d41acb",
+      "location": "Palo Alto, CA, United States",
+      "category": "new_grad",
+      "updated": "2024-08-15",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Product Designer, New Grad - US Government",
+      "url": "https://jobs.lever.co/palantir/5f7a90e7-f927-47bf-90ed-52d17c58ae02",
+      "location": "New York, NY, United States",
+      "category": "new_grad",
+      "updated": "2024-11-21",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, Internship",
+      "url": "https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249",
+      "location": "Denver, CO, United States",
+      "category": "internship",
+      "updated": "2024-08-29",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, Internship",
+      "url": "https://jobs.lever.co/palantir/7d69cf8a-06fd-4f05-bd84-27149db29c4d",
+      "location": "New York, NY, United States",
+      "category": "internship",
+      "updated": "2022-06-30",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, Internship",
+      "url": "https://jobs.lever.co/palantir/bdcfb29f-4f27-42de-933f-7f83a359b9f0",
+      "location": "Washington, D.C., United States",
+      "category": "internship",
+      "updated": "2021-07-01",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, Internship",
+      "url": "https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c",
+      "location": "Palo Alto, CA, United States",
+      "category": "internship",
+      "updated": "2021-07-01",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, Internship - Defense Tech",
+      "url": "https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e",
+      "location": "New York, NY, United States",
+      "category": "internship",
+      "updated": "2024-08-05",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, Internship - Defense Tech",
+      "url": "https://jobs.lever.co/palantir/a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d",
+      "location": "Palo Alto, CA, United States",
+      "category": "internship",
+      "updated": "2024-08-05",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, Internship - Defense Tech",
+      "url": "https://jobs.lever.co/palantir/f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7",
+      "location": "Washington, D.C., United States",
+      "category": "internship",
+      "updated": "2024-08-05",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, Internship - Infrastructure",
+      "url": "https://jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3",
+      "location": "New York, NY, United States",
+      "category": "internship",
+      "updated": "2025-06-26",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, Internship - Infrastructure",
+      "url": "https://jobs.lever.co/palantir/f221738b-e97c-4ce3-a12a-17ada2b855e4",
+      "location": "Palo Alto, CA, United States",
+      "category": "internship",
+      "updated": "2025-08-19",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, Internship - Production Infrastructure",
+      "url": "https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1",
+      "location": "Seattle, WA, United States",
+      "category": "internship",
+      "updated": "2025-06-26",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, Internship - Production Infrastructure",
+      "url": "https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116",
+      "location": "New York, NY, United States",
+      "category": "internship",
+      "updated": "2025-06-26",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, Internship - Production Infrastructure",
+      "url": "https://jobs.lever.co/palantir/3ab9e715-1ea9-4c6c-ad50-7340eac14e86",
+      "location": "Washington, D.C., United States",
+      "category": "internship",
+      "updated": "2025-08-19",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, Internship - Sovereign AI Systems",
+      "url": "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312",
+      "location": "New York, NY, United States",
+      "category": "internship",
+      "updated": "2026-11-05",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, New Grad",
+      "url": "https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92",
+      "location": "New York, NY, United States",
+      "category": "new_grad",
+      "updated": "2021-07-01",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, New Grad",
+      "url": "https://jobs.lever.co/palantir/c34b424e-caf2-455a-b104-ae1096ccca29",
+      "location": "Denver, CO, United States",
+      "category": "new_grad",
+      "updated": "2020-10-27",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, New Grad - Defense",
+      "url": "https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+      "location": "New York, NY, United States",
+      "category": "new_grad",
+      "updated": "2025-06-19",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, New Grad - Defense",
+      "url": "https://jobs.lever.co/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79",
+      "location": "Washington, D.C., United States",
+      "category": "new_grad",
+      "updated": "2025-06-19",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, New Grad - Defense",
+      "url": "https://jobs.lever.co/palantir/f362d7aa-360d-4059-ab38-f482742693b3",
+      "location": "Palo Alto, CA, United States",
+      "category": "new_grad",
+      "updated": "2025-06-19",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, New Grad - Infrastructure",
+      "url": "https://jobs.lever.co/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "location": "New York, NY, United States",
+      "category": "new_grad",
+      "updated": "2025-06-26",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, New Grad - Infrastructure",
+      "url": "https://jobs.lever.co/palantir/7d75bed5-45d8-4876-840a-2d92ea79c98d",
+      "location": "Palo Alto, CA, United States",
+      "category": "new_grad",
+      "updated": "2025-08-19",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, New Grad - Production Infrastructure",
+      "url": "https://jobs.lever.co/palantir/15844944-fb69-4b57-9531-e988650b20c6",
+      "location": "Washington, D.C., United States",
+      "category": "new_grad",
+      "updated": "2025-08-19",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, New Grad - Production Infrastructure",
+      "url": "https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af",
+      "location": "Seattle, WA, United States",
+      "category": "new_grad",
+      "updated": "2025-06-26",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Software Engineer, New Grad - Production Infrastructure",
+      "url": "https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a",
+      "location": "New York, NY, United States",
+      "category": "new_grad",
+      "updated": "2025-06-26",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial",
+      "url": "https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3",
+      "location": "Chicago, IL, United States",
+      "category": "internship",
+      "updated": "2026-06-24",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial",
+      "url": "https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d",
+      "location": "New York, NY, United States",
+      "category": "internship",
+      "updated": "2026-03-20",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - USG",
+      "url": "https://jobs.lever.co/palantir/5c4c65c5-77da-4d36-856c-4ade87631019",
+      "location": "Washington, D.C., United States",
+      "category": "internship",
+      "updated": "2026-04-23",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - USG",
+      "url": "https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333",
+      "location": "New York, NY, United States",
+      "category": "internship",
+      "updated": "2026-03-20",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "slug": "palantir",
+      "sponsorUrl": "https://vistarapath.com/sponsors/palantir",
+      "title": "Year at Palantir - Software Engineer, Internship",
+      "url": "https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329",
+      "location": "New York, NY, United States",
+      "category": "internship",
+      "updated": "2026-03-20",
+      "ats": "lever",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "security clearance"
+      ]
+    },
+    {
+      "company": "Affirm",
+      "slug": "affirm",
+      "sponsorUrl": "https://vistarapath.com/sponsors/affirm",
+      "title": "Internal Auditor I, Early Career",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8206173003",
+      "location": "New York, New York, United States",
+      "category": "new_grad",
+      "updated": "2026-12-02",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "sponsorship is not available"
+      ]
+    },
+    {
+      "company": "Affirm",
+      "slug": "affirm",
+      "sponsorUrl": "https://vistarapath.com/sponsors/affirm",
+      "title": "Compensation Analyst I, Early Career",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8200669003",
+      "location": "New York, New York, United States",
+      "category": "new_grad",
+      "updated": "2026-12-02",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "sponsorship is not available"
+      ]
+    },
+    {
+      "company": "Affirm",
+      "slug": "affirm",
+      "sponsorUrl": "https://vistarapath.com/sponsors/affirm",
+      "title": "Analyst, Early Career (Full Stack)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8039471003",
+      "location": "New York, New York, United States; San Francisco, California, United States",
+      "category": "new_grad",
+      "updated": "2026-12-01",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "sponsorship is not available"
+      ]
+    },
+    {
+      "company": "Affirm",
+      "slug": "affirm",
+      "sponsorUrl": "https://vistarapath.com/sponsors/affirm",
+      "title": "Licensing Specialist I",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8215380003",
+      "location": "Remote US",
+      "category": "new_grad",
+      "updated": "2026-12-02",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "sponsorship is not available"
+      ]
+    },
+    {
+      "company": "Affirm",
+      "slug": "affirm",
+      "sponsorUrl": "https://vistarapath.com/sponsors/affirm",
+      "title": "Capital Markets Specialist I, Early Career",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8205833003",
+      "location": "New York, New York, United States",
+      "category": "new_grad",
+      "updated": "2026-12-02",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "sponsorship is not available"
+      ]
+    },
+    {
+      "company": "Affirm",
+      "slug": "affirm",
+      "sponsorUrl": "https://vistarapath.com/sponsors/affirm",
+      "title": "Social Media Specialist - Community, Early Career (SF)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8228810003",
+      "location": "San Francisco, California, United States",
+      "category": "new_grad",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "sponsorship is not available"
+      ]
+    },
+    {
+      "company": "Airbnb",
+      "slug": "airbnb",
+      "sponsorUrl": "https://vistarapath.com/sponsors/airbnb",
+      "title": "Legal Intern, General Counsel",
+      "url": "https://careers.airbnb.com/positions/8431597?gh_jid=8431597",
+      "location": "United States",
+      "category": "internship",
+      "updated": "2026-12-16",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "sponsorship is unavailable"
+      ]
+    },
+    {
+      "company": "Airbnb",
+      "slug": "airbnb",
+      "sponsorUrl": "https://vistarapath.com/sponsors/airbnb",
+      "title": "Legal Intern, Privacy",
+      "url": "https://careers.airbnb.com/positions/8431495?gh_jid=8431495",
+      "location": "United States",
+      "category": "internship",
+      "updated": "2026-12-09",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "sponsorship is unavailable"
+      ]
+    },
+    {
+      "company": "Databricks",
+      "slug": "databricks",
+      "sponsorUrl": "https://vistarapath.com/sponsors/databricks",
+      "title": "Data Science Intern (2027 Start)",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002",
+      "location": "Mountain View, California; San Francisco, California",
+      "category": "internship",
+      "updated": "2026-12-04",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "export-controlled"
+      ]
+    },
+    {
+      "company": "Databricks",
+      "slug": "databricks",
+      "sponsorUrl": "https://vistarapath.com/sponsors/databricks",
+      "title": "Product Design Intern (2027 Start)",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8787352002",
+      "location": "San Francisco, California; Seattle, Washington",
+      "category": "internship",
+      "updated": "2026-12-04",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "export-controlled"
+      ]
+    },
+    {
+      "company": "Databricks",
+      "slug": "databricks",
+      "sponsorUrl": "https://vistarapath.com/sponsors/databricks",
+      "title": "Software Engineering Intern (2027)",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002",
+      "location": "Bellevue, Washington; Mountain View, California; San Francisco, California",
+      "category": "internship",
+      "updated": "2026-12-04",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "export-controlled"
+      ]
+    },
+    {
+      "company": "Databricks",
+      "slug": "databricks",
+      "sponsorUrl": "https://vistarapath.com/sponsors/databricks",
+      "title": "Product Design New Grad (2027 Start)",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8843577002",
+      "location": "San Francisco, California; Seattle, Washington",
+      "category": "new_grad",
+      "updated": "2026-12-04",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "export-controlled"
+      ]
+    },
+    {
+      "company": "Databricks",
+      "slug": "databricks",
+      "sponsorUrl": "https://vistarapath.com/sponsors/databricks",
+      "title": "PhD GenAI Research Scientist Intern",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7011263002",
+      "location": "San Francisco, California",
+      "category": "internship",
+      "updated": "2026-12-04",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "export-controlled"
+      ]
+    },
+    {
+      "company": "Datadog",
+      "slug": "datadog",
+      "sponsorUrl": "https://vistarapath.com/sponsors/datadog",
+      "title": "Research Science Intern (PhD)",
+      "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916",
+      "location": "New York, New York, USA",
+      "category": "internship",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "export control"
+      ]
+    },
+    {
+      "company": "Datadog",
+      "slug": "datadog",
+      "sponsorUrl": "https://vistarapath.com/sponsors/datadog",
+      "title": "Research Science Intern (PhD)",
+      "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657",
+      "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
+      "category": "internship",
+      "updated": "2026-12-17",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "export control"
+      ]
+    },
+    {
+      "company": "IMC",
+      "slug": "imc-americas",
+      "sponsorUrl": "https://vistarapath.com/sponsors/imc-americas",
+      "title": "2027 IMC PhD Fellowship",
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5036172101",
+      "location": "Chicago, United States; New York, United States",
+      "category": "new_grad",
+      "updated": "2026-12-15",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "export control"
+      ]
+    },
+    {
+      "company": "Riot Games",
+      "slug": "riot-games",
+      "sponsorUrl": "https://vistarapath.com/sponsors/riot-games",
+      "title": "Animation Art Intern - Summer 2027",
+      "url": "https://www.riotgames.com/en/work-with-us/job/8356855?gh_jid=8356855",
+      "location": "Los Angeles, USA",
+      "category": "internship",
+      "updated": "2026-12-09",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "do not sponsor",
+        "not eligible for sponsorship"
+      ]
+    },
+    {
+      "company": "Riot Games",
+      "slug": "riot-games",
+      "sponsorUrl": "https://vistarapath.com/sponsors/riot-games",
+      "title": "Anti-Cheat Engineering Intern (Masters/PhD) - Summer 2027",
+      "url": "https://www.riotgames.com/en/work-with-us/job/8356789?gh_jid=8356789",
+      "location": "Los Angeles, USA",
+      "category": "internship",
+      "updated": "2026-12-09",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "do not sponsor",
+        "not eligible for sponsorship"
+      ]
+    },
+    {
+      "company": "Riot Games",
+      "slug": "riot-games",
+      "sponsorUrl": "https://vistarapath.com/sponsors/riot-games",
+      "title": "Community Manager Intern - Summer 2027",
+      "url": "https://www.riotgames.com/en/work-with-us/job/8354416?gh_jid=8354416",
+      "location": "Los Angeles, USA",
+      "category": "internship",
+      "updated": "2026-12-09",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "do not sponsor",
+        "not eligible for sponsorship"
+      ]
+    },
+    {
+      "company": "Riot Games",
+      "slug": "riot-games",
+      "sponsorUrl": "https://vistarapath.com/sponsors/riot-games",
+      "title": "Concept Art Intern, Teamfight Tactics - Summer 2027",
+      "url": "https://www.riotgames.com/en/work-with-us/job/8356866?gh_jid=8356866",
+      "location": "Los Angeles, USA",
+      "category": "internship",
+      "updated": "2026-12-09",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "do not sponsor",
+        "not eligible for sponsorship"
+      ]
+    },
+    {
+      "company": "Riot Games",
+      "slug": "riot-games",
+      "sponsorUrl": "https://vistarapath.com/sponsors/riot-games",
+      "title": "Data Engineering Intern - Summer 2027",
+      "url": "https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716",
+      "location": "Los Angeles, USA",
+      "category": "internship",
+      "updated": "2026-12-09",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "do not sponsor",
+        "not eligible for sponsorship"
+      ]
+    },
+    {
+      "company": "Riot Games",
+      "slug": "riot-games",
+      "sponsorUrl": "https://vistarapath.com/sponsors/riot-games",
+      "title": "Game Producer Intern, Teamfight Tactics (Masters/PhD) - Summer 2027",
+      "url": "https://www.riotgames.com/en/work-with-us/job/8356876?gh_jid=8356876",
+      "location": "Los Angeles, USA",
+      "category": "internship",
+      "updated": "2026-12-09",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "do not sponsor",
+        "not eligible for sponsorship"
+      ]
+    },
+    {
+      "company": "Riot Games",
+      "slug": "riot-games",
+      "sponsorUrl": "https://vistarapath.com/sponsors/riot-games",
+      "title": "Insights Analyst Intern, League of Legends - Summer 2027",
+      "url": "https://www.riotgames.com/en/work-with-us/job/8356372?gh_jid=8356372",
+      "location": "Los Angeles, USA",
+      "category": "internship",
+      "updated": "2026-11-24",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "do not sponsor",
+        "not eligible for sponsorship"
+      ]
+    },
+    {
+      "company": "Riot Games",
+      "slug": "riot-games",
+      "sponsorUrl": "https://vistarapath.com/sponsors/riot-games",
+      "title": "MBA Rotational Program - Summer 2027",
+      "url": "https://www.riotgames.com/en/work-with-us/job/8238328?gh_jid=8238328",
+      "location": "Los Angeles, USA",
+      "category": "new_grad",
+      "updated": "2026-11-24",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "do not sponsor",
+        "not eligible for sponsorship"
+      ]
+    },
+    {
+      "company": "Riot Games",
+      "slug": "riot-games",
+      "sponsorUrl": "https://vistarapath.com/sponsors/riot-games",
+      "title": "Machine Learning Engineering Intern (Masters/PhD) - Summer 2027",
+      "url": "https://www.riotgames.com/en/work-with-us/job/8356771?gh_jid=8356771",
+      "location": "Los Angeles, USA",
+      "category": "internship",
+      "updated": "2026-12-09",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "do not sponsor",
+        "not eligible for sponsorship"
+      ]
+    },
+    {
+      "company": "Riot Games",
+      "slug": "riot-games",
+      "sponsorUrl": "https://vistarapath.com/sponsors/riot-games",
+      "title": "Rendering Technical Art Intern, League of Legends - Summer 2027",
+      "url": "https://www.riotgames.com/en/work-with-us/job/8356830?gh_jid=8356830",
+      "location": "Los Angeles, USA",
+      "category": "internship",
+      "updated": "2026-12-09",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "do not sponsor",
+        "not eligible for sponsorship"
+      ]
+    },
+    {
+      "company": "Riot Games",
+      "slug": "riot-games",
+      "sponsorUrl": "https://vistarapath.com/sponsors/riot-games",
+      "title": "Motion Graphics Art Intern - Summer 2027",
+      "url": "https://www.riotgames.com/en/work-with-us/job/8356815?gh_jid=8356815",
+      "location": "Los Angeles, USA",
+      "category": "internship",
+      "updated": "2026-12-18",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "do not sponsor",
+        "not eligible for sponsorship"
+      ]
+    },
+    {
+      "company": "Riot Games",
+      "slug": "riot-games",
+      "sponsorUrl": "https://vistarapath.com/sponsors/riot-games",
+      "title": "Social Media Manager Intern - Summer 2027",
+      "url": "https://www.riotgames.com/en/work-with-us/job/8356358?gh_jid=8356358",
+      "location": "Los Angeles, USA",
+      "category": "internship",
+      "updated": "2026-12-09",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "do not sponsor",
+        "not eligible for sponsorship"
+      ]
+    },
+    {
+      "company": "Riot Games",
+      "slug": "riot-games",
+      "sponsorUrl": "https://vistarapath.com/sponsors/riot-games",
+      "title": "Technical Game Design Intern - Summer 2027",
+      "url": "https://www.riotgames.com/en/work-with-us/job/8356525?gh_jid=8356525",
+      "location": "Los Angeles, USA",
+      "category": "internship",
+      "updated": "2026-12-11",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "do not sponsor",
+        "not eligible for sponsorship"
+      ]
+    },
+    {
+      "company": "Riot Games",
+      "slug": "riot-games",
+      "sponsorUrl": "https://vistarapath.com/sponsors/riot-games",
+      "title": "Rendering Technical Art Intern (Lighting), League of Legends - Summer 2027",
+      "url": "https://www.riotgames.com/en/work-with-us/job/8356807?gh_jid=8356807",
+      "location": "Los Angeles, USA",
+      "category": "internship",
+      "updated": "2026-12-09",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "do not sponsor",
+        "not eligible for sponsorship"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "Entry-Level Production Technician, PCBA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8657538002?gh_jid=8657538002",
+      "location": "Redmond, WA",
+      "category": "new_grad",
+      "updated": "2026-12-16",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Electrical - Satellites (Starlink)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8931507002?gh_jid=8931507002",
+      "location": "Redmond, WA",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Aerospace Software (Starfall)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002",
+      "location": "Hawthorne, CA",
+      "category": "new_grad",
+      "updated": "2026-12-16",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Civil/Structural (Starship)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8731991002?gh_jid=8731991002",
+      "location": "Starbase, TX",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Electrical (Starfall)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8957873002?gh_jid=8957873002",
+      "location": "Hawthorne, CA",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "Machining Technician (Starlink) - Entry Level",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8700616002?gh_jid=8700616002",
+      "location": "Woodinville, WA",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Electrical - '26/'27 (Starlink/Starmind)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8930370002?gh_jid=8930370002",
+      "location": "Bastrop, TX",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, GNC- '26/'27 (Starlink)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8696105002?gh_jid=8696105002",
+      "location": "Redmond, WA",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Electrical (Starship)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8729124002?gh_jid=8729124002",
+      "location": "Starbase, TX",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Electrical - '26/'27 (Starlink)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8696490002?gh_jid=8696490002",
+      "location": "Redmond, WA",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Chemical & Materials - '26/'27 (Starlink/Starmind)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8931175002?gh_jid=8931175002",
+      "location": "Bastrop, TX",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Launch & Test (Starship)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8578087002?gh_jid=8578087002",
+      "location": "Starbase, TX",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Infrastructure",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8893406002?gh_jid=8893406002",
+      "location": "Starbase, TX",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Manufacturing (Starshield)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8752547002?gh_jid=8752547002",
+      "location": "Hawthorne, CA",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "Secret clearance",
+        "Top Secret",
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Mechanical - '26/'27 (Starlink)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8696986002?gh_jid=8696986002",
+      "location": "Redmond, WA",
+      "category": "new_grad",
+      "updated": "2026-12-14",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Manufacturing (Starship)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8729120002?gh_jid=8729120002",
+      "location": "Starbase, TX",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Mechanical (Cape Canaveral)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8622574002?gh_jid=8622574002",
+      "location": "Cape Canaveral, FL",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Electrical (Starshield)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8900641002?gh_jid=8900641002",
+      "location": "Hawthorne, CA",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Mechanical Design (Starshield)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8766964002?gh_jid=8766964002",
+      "location": "Hawthorne, CA",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "Secret clearance",
+        "Top Secret",
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Mechanical",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8933711002?gh_jid=8933711002",
+      "location": "McGregor, TX",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Mechanical (Starship)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8729117002?gh_jid=8729117002",
+      "location": "Starbase, TX",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Mechanical - Satellites (Starlink)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8931509002?gh_jid=8931509002",
+      "location": "Redmond, WA",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Power Generation (Starship)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8803009002?gh_jid=8803009002",
+      "location": "Starbase, TX",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Propulsion (Raptor)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8957363002?gh_jid=8957363002",
+      "location": "Hawthorne, CA",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Security Software (Starshield)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8802897002?gh_jid=8802897002",
+      "location": "Washington, DC",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "Top Secret",
+        "security clearance",
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Mechanical - '26/'27 (Starlink/Starmind)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8930094002?gh_jid=8930094002",
+      "location": "Bastrop, TX",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Propulsion (Starship)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8729085002?gh_jid=8729085002",
+      "location": "Starbase, TX",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Security Software (Starshield)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8802882002?gh_jid=8802882002",
+      "location": "Hawthorne, CA",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "Top Secret",
+        "security clearance",
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Software - '26/'27 (Starlink)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002",
+      "location": "Redmond, WA",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Software - '26/'27 (Starlink)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002",
+      "location": "Palo Alto, CA",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Software - '26/'27 (Starlink)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8696097002?gh_jid=8696097002",
+      "location": "Bastrop, TX",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Software (Application Software)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8730567002?gh_jid=8730567002",
+      "location": "Hawthorne, CA",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8696143002?gh_jid=8696143002",
+      "location": "Redmond, WA",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8696158002?gh_jid=8696158002",
+      "location": "Palo Alto, CA",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8724316002?gh_jid=8724316002",
+      "location": "Hawthorne, CA",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8696156002?gh_jid=8696156002",
+      "location": "Bastrop, TX",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Software (Starship)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002",
+      "location": "Hawthorne, CA",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Software (Starship)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8729121002?gh_jid=8729121002",
+      "location": "Starbase, TX",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Starship Components",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8783046002?gh_jid=8783046002",
+      "location": "Hawthorne, CA",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Engineer, Software (Starfall)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8854394002?gh_jid=8854394002",
+      "location": "Hawthorne, CA",
+      "category": "new_grad",
+      "updated": "2026-12-16",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "New Graduate Software Engineer (Starshield)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002",
+      "location": "Hawthorne, CA",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "Top Secret",
+        "security clearance",
+        "ITAR"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "slug": "space-exploration-technologies",
+      "sponsorUrl": "https://vistarapath.com/sponsors/space-exploration-technologies",
+      "title": "Production Technician - Entry Level",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966278002?gh_jid=8966278002",
+      "location": "Redmond, WA",
+      "category": "new_grad",
+      "updated": "2026-12-12",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "ITAR"
+      ]
+    },
+    {
+      "company": "Verkada",
+      "slug": "verkada",
+      "sponsorUrl": "https://vistarapath.com/sponsors/verkada",
+      "title": "Dec 2026 Grads: Sales Development Representative (AAE), Salt Lake City",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5226746007",
+      "location": "Salt Lake City, UT United States",
+      "category": "new_grad",
+      "updated": "2026-12-10",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "unable to sponsor"
+      ]
+    },
+    {
+      "company": "Verkada",
+      "slug": "verkada",
+      "sponsorUrl": "https://vistarapath.com/sponsors/verkada",
+      "title": "Enterprise Development Representative (December 2026 Grads)",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5226332007",
+      "location": "Austin, TX United States",
+      "category": "new_grad",
+      "updated": "2026-12-10",
+      "ats": "greenhouse",
+      "postingCheck": "blocker_in_posting",
+      "blockers": [
+        "unable to sponsor"
+      ]
+    }
+  ]
+}
