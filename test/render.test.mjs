@@ -46,6 +46,8 @@ test("readme counts match the roles and links to Vistara Path", () => {
   assert.match(readme, /\[Software Engineer, New Grad\]\(https:\/\/stripe\.com\/jobs\/search\?gh_jid=1\)/);
   assert.match(readme, /\[H-1B history\]\(https:\/\/vistarapath\.com\/sponsors\/waymo\)/);
   assert.match(readme, /not a guarantee of sponsorship/);
+  assert.match(readme, /\[MIT License\]\(LICENSE\)/);
+  assert.match(readme, /Copyright 2026 Vistara Path/);
   assert.equal(readme.includes("Marist"), false);
   assert.equal(readme.includes("Sachin"), false);
   const rows = readme.split("\n").filter((line) => line.startsWith("| ["));

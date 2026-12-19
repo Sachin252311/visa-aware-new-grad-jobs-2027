@@ -145,7 +145,7 @@ export function renderReadme(report) {
     "",
     "Roles are fetched from each employer's public, unauthenticated ATS JSON API:",
     "",
-    "- Greenhouse: `https://boards-api.greenhouse.io/v1/boards/{token}/jobs`",
+    "- Greenhouse: `https://boards-api.greenhouse.io/v1/boards/{token}/jobs?content=true`",
     "- Lever: `https://api.lever.co/v0/postings/{slug}?mode=json`",
     "- Ashby: `https://api.ashbyhq.com/posting-api/job-board/{slug}`",
     "",
@@ -156,6 +156,10 @@ export function renderReadme(report) {
     "The date on each row is the posting's last updated or published date from the ATS, when the board provides one.",
     "",
     "This repository updates itself daily at 13:00 UTC (8:00 AM Eastern Standard Time, 9:00 AM Eastern Daylight Time) via GitHub Actions. To refresh locally on Node.js 22, run `node scripts/update_jobs.mjs`.",
+    "",
+    "## License",
+    "",
+    "This project is open source under the [MIT License](LICENSE). Copyright 2026 Vistara Path.",
     "",
   );
 

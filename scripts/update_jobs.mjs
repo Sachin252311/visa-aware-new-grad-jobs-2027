@@ -22,8 +22,9 @@ const HEADERS = {
   "user-agent": "visa-aware-new-grad-jobs-2027",
 };
 
-const LIST_CONCURRENCY = 6;
-const DETAIL_CONCURRENCY = 8;
+const LIST_CONCURRENCY = 8;
+const DETAIL_CONCURRENCY = 12;
+const REQUEST_TIMEOUT_MS = 20000;
 
 function sponsorUrl(slug) {
   return `https://vistarapath.com/sponsors/${slug}`;
@@ -31,7 +32,7 @@ function sponsorUrl(slug) {
 
 function boardUrl(company) {
   if (company.ats === "greenhouse") {
-    return `https://boards-api.greenhouse.io/v1/boards/${encodeURIComponent(company.token)}/jobs`;
+    return `https://boards-api.greenhouse.io/v1/boards/${encodeURIComponent(company.token)}/jobs?content=true`;
   }
   if (company.ats === "lever") {
     return `https://api.lever.co/v0/postings/${encodeURIComponent(company.token)}?mode=json`;
@@ -69,7 +70,7 @@ async function fetchJson(url) {
   let lastError;
   for (let attempt = 0; attempt < 3; attempt += 1) {
     const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 30000);
+    const timer = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
     try {
       const response = await fetch(url, { signal: controller.signal, headers: HEADERS });
       if (response.status === 429 || response.status >= 500) {
@@ -193,7 +194,7 @@ function rolesFromBoard(company, payload) {
           url: job.absolute_url,
           location: greenhouseLocation(job),
           updated: job.updated_at || job.first_published,
-          text: null,
+          text: job.content || null,
         }),
       )
       .filter(Boolean);
@@ -278,6 +279,7 @@ function publicRole(role, extra = {}) {
 }
 
 async function main() {
+  const started = Date.now();
   const companies = await loadCompanies();
   const generatedAt = new Date().toISOString();
   const skippedBoards = [];
@@ -308,14 +310,15 @@ async function main() {
         filtered.push(publicRole(role, { postingCheck: "blocker_in_posting", blockers: titleScreen.blockers }));
         continue;
       }
-      if (role.ats === "greenhouse") needsDetail.push(role);
-      else if (role.text && role.text.trim()) {
+      if (role.text && String(role.text).trim()) {
         const screen = findBlockers(`${role.title}\n${role.text}`);
         if (screen.blocked) {
           filtered.push(publicRole(role, { postingCheck: "blocker_in_posting", blockers: screen.blockers }));
         } else {
           listed.push(publicRole(role, { postingCheck: "no_blocker_in_posting" }));
         }
+      } else if (role.ats === "greenhouse") {
+        needsDetail.push(role);
       } else {
         unscreenedCount += 1;
       }
@@ -381,8 +384,9 @@ async function main() {
   await writeFile(jobsPath, `${JSON.stringify(jobs, null, 2)}\n`);
   await writeFile(readmePath, renderReadme(report));
 
+  const elapsedSeconds = ((Date.now() - started) / 1000).toFixed(1);
   console.log(
-    `Wrote ${listedRoles.length} roles (${newGrad.length} new grad, ${internships.length} internships). Filtered out ${filteredRoles.length}. Unscreened ${unscreenedCount}. Skipped boards ${skippedBoards.length}.`,
+    `Wrote ${listedRoles.length} roles (${newGrad.length} new grad, ${internships.length} internships). Filtered out ${filteredRoles.length}. Unscreened ${unscreenedCount}. Skipped boards ${skippedBoards.length}. Runtime ${elapsedSeconds}s.`,
   );
 }
 
