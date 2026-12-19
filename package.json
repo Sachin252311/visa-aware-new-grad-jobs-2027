@@ -1,6 +1,7 @@
 {
   "name": "visa-aware-new-grad-jobs-2027",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=22"
